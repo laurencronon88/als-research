@@ -27,6 +27,10 @@ Several large health studies hold blood from people who later developed ALS with
 
 If you work in this field and can answer, correct an error, or point to work that already covers this, please [open an issue](../../issues). Corrections are welcome and will be added.
 
+## Updates
+
+**12 December 2026.** I wrote to two research groups about this question. One replied. Work on a blood version of the TDP-43 marker test is in progress, and results are being prepared for publication. I'll update this page when they're published.
+
 ## For families living with ALS
 
 These notes are about research, not care. The treatments with the best evidence today are riluzole, breathing support (non-invasive ventilation) and care from a specialist multidisciplinary ALS clinic. Please talk to your care team about anything you read here.
