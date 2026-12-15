@@ -8,6 +8,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 [What regulates these microRNAs?](studies/02-microrna-regulation.md) Lower levels inside spinal neurons could reflect changes in production, processing, breakdown or release. Studies in ALS models give conflicting signals about raising miR-124. We are prioritizing the cause of the difference.
 
+[Can existing human data distinguish release from reduced production?](studies/02-vesicle-audit.md) We verified assay metadata for 52 of 60 extracellular vesicle samples. The spinal samples we could verify separate by both disease group and assay cartridge, limiting interpretation.
+
 ## Study 01 · On hold
 
 TDP-43 normally helps cells assemble RNA instructions. When that work breaks down, cells can include segments they usually skip. One affected gene, UNC13A, helps nerve cells communicate.

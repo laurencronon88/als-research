@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · Assay layout
+
+Added a [60-sample extracellular vesicle inventory and partial cartridge audit](studies/02-vesicle-audit.md). Documented the failed precursor measurement in earlier human tissue work and the limits of inferring release from fluid measurements.
+
 ## 14 December 2026 · MicroRNA regulation
 
 Reviewed [evidence for processing, release and survival](studies/02-microrna-regulation.md). Added conflicting findings from ALS models and distinguished changes in fluid biomarkers from clinical outcomes.

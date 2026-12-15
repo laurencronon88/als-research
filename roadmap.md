@@ -6,6 +6,8 @@
 
 [MicroRNA evidence review](studies/02-microrna-regulation.md) · Check whether the same donors have measurements of precursor and mature RNA. Keep fluid biomarkers separate from cellular measurements. Defer any conclusion about which direction of change would help.
 
+[Human vesicle data audit](studies/02-vesicle-audit.md) · Resolve the two outstanding spinal sample records before judging whether a within-cartridge comparison is possible. Seek matched intracellular measurements separately.
+
 ## Study 01 · Conditional plan for UNC13A
 
 | Order | Deliverable | Decision |

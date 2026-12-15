@@ -11,3 +11,7 @@ All entries are leads. Individual access, available fields, linkage and permissi
 | [PRO-ACT](https://ncri1.partners.org/ProACT/Document/DisplayLatest/) | Understand visit patterns in trial populations | Check selection and follow-up. Clinical scores alone cannot replicate the molecular analysis. |
 
 Record release, data owner, terms, eligible donor count, missing fields and overlap before analysis. Never infer donor matches across collections.
+
+## Sample-level reviews
+
+[GSE179819](studies/02-vesicle-audit.md) covers vesicles from serum and postmortem tissue. Eight of 60 sample records still need group and cartridge verification. [GSE115130](studies/02-spared-neurons.md) covers pooled neurons and lacks direct mature microRNA measurements.
