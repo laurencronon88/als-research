@@ -1,4 +1,5 @@
 """Python 3.10+. Run in the folder containing the three files listed in 03-pore.md."""
+import sys
 import csv
 import gzip
 import re
@@ -29,7 +30,10 @@ for series, size in [(93939,39),(115130,14)]:
     if series == 115130:
         als, pairs = data, sorted(sc & omn)
 
-genes = ('CHMP7','POM121','SUN1')
+if sys.argv[1:] not in ([], ['--smd1']):
+    raise SystemExit('Use no option or --smd1')
+smd1 = bool(sys.argv[1:])
+genes = ('SNRPD1',) if smd1 else ('CHMP7','POM121','SUN1')
 with gzip.open('GSE115130_GEO_ALS_RPKMS_SC_OMN.txt.gz','rt') as src:
     table = csv.reader(src,delimiter='\t')
     labels = next(table)[1:]
@@ -42,7 +46,7 @@ with gzip.open('GSE115130_GEO_ALS_RPKMS_SC_OMN.txt.gz','rt') as src:
                 raise ValueError(gene)
             values[gene] = dict(zip(labels,map(float,row)))
 
-out = Path(__file__).with_name('03-pore.csv')
+out = Path(__file__).with_name('04-regions.csv' if smd1 else '03-pore.csv')
 with out.open('w',newline='') as stream:
     writer = csv.writer(stream,lineterminator='\n')
     writer.writerow(['gene','series_case','spinal_samples','spinal_mean_RPKM','oculomotor_RPKM','ocular_over_spinal'])

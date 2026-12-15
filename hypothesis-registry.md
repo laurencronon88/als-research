@@ -45,6 +45,8 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H026](#h026) | 2026-12-15 | Protection through pore maintenance | Active | Low |
 | [H027](#h027) | 2026-12-15 | SmD1 and CHMP7 entry | Supported | Moderate |
 | [H028](#h028) | 2026-12-15 | Resistance after CHMP7 accumulation | Active | Low |
+| [H029](#h029) | 2026-12-15 | Higher SmD1 transcript in spared neurons | Weakened | Low |
+| [H030](#h030) | 2026-12-15 | Assembly failure before SmD1 depletion | Active | Low |
 
 ## Decision history
 
@@ -60,6 +62,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-15 | H024–H026 | Separated [published pore findings](hypotheses.md) from the proposed within-donor resistance comparison. |
 | 2026-12-15 | H026 | [RNA comparison](studies/03-pore.md) found the POM121 and SUN1 direction also in unpaired controls. Active and low confidence retained. Prioritize localization over abundance. |
 | 2026-12-15 | H024, H026–H028 | [128-line reanalysis](studies/03-line-analysis.md) supports the model association in the original cohort. Retained H026 at low confidence. Added the published SmD1 finding separately from the regional prediction. |
+| 2026-12-15 | H027, H029–H030 | [Human SmD1 review](studies/04-smd1.md) found inconsistent regional RNA direction. Kept H027 restricted to models, weakened H029 and opened H030 as an alternative. |
 
 ## Entries
 
@@ -370,6 +373,28 @@ At comparable nuclear CHMP7 burden, relatively spared neurons retain more pore-l
 - **Counterevidence or limit.** [Control RNA patterns](studies/03-pore.md) show baseline regional differences. Differences in cell survival could also bias comparisons.
 - **What would change the assessment.** Similar POM121 loss at comparable CHMP7 burden in both regions would weaken this particular explanation.
 - **Next check.** Verify paired protein coverage and comparable CHMP7 ranges. Separate this prediction from reduced CHMP7 entry itself.
+
+### H029
+
+**Higher SmD1 transcript in spared neurons** · Proposed 2026-12-15 · Project inference · Weakened · Low confidence
+
+Oculomotor neurons consistently express more SNRPD1 RNA than spinal motor neurons within ALS donors.
+
+- **Evidence.** [Control tissue](studies/04-smd1.md) showed higher median RNA in oculomotor samples across different donors.
+- **Counterevidence or limit.** Only one of three paired ALS cases had the predicted direction. Sporadic status is uncertain.
+- **What would change the assessment.** Reproducible differences in a larger paired sporadic cohort after accounting for regional differences in controls would restore interest.
+- **Next check.** Prioritize paired protein and assembly measurements before drawing functional conclusions.
+
+### H030
+
+**Assembly failure before SmD1 depletion** · Proposed 2026-12-15 · Project inference · Active · Low confidence
+
+In a subset of sporadic ALS neurons, impaired assembly of RNA-splicing particles precedes and contributes to lower levels of SmD1 protein.
+
+- **Evidence.** [Non-neuronal models](https://pmc.ncbi.nlm.nih.gov/articles/PMC5551706/) connect disrupted assembly to reduced Sm proteins.
+- **Counterevidence or limit.** [Human tissue results](studies/04-smd1.md) lack paired assembly and protein data. Detection is incomplete.
+- **What would change the assessment.** Preserved assembly through reproducible SmD1 loss in comparable models would weaken the proposed sequence.
+- **Next check.** Seek longitudinal observations separating RNA abundance, protein levels, assembly and CHMP7 localization.
 
 ## Update rules
 

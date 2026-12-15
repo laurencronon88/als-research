@@ -1,0 +1,5 @@
+scope,group,n,median_deposited_value,leave_one_out_min,leave_one_out_max
+matched,sALS,12,2.8839,2.8385,2.9293
+matched,Control,8,2.7152,2.6972,2.7332
+suffix_only,sALS,12,2.8839,2.8385,2.9293
+suffix_only,Control,9,2.6972,2.6806,2.7152
