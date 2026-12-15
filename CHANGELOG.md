@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · Whole spinal tissue
+
+Added a [second dataset check](studies/02-lumbar.md) with provisional subgroup labels and cartridge-specific medians.
+
 ## 14 December 2026 · Molecular measurements
 
 Resolved eight missing records and checked all 60 raw files. Added [two-probe results](studies/02-vesicle-results.md), raw background checks, within-cartridge comparisons and reproducible code. Supersedes the partial layout audit.
