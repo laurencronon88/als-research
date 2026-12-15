@@ -1,6 +1,6 @@
 # Data feasibility inventory
 
-All entries are leads. Individual access, available fields, linkage and permission to redistribute remain unverified.
+The resources in the table below are leads. Individual access, available fields, linkage and permission to redistribute remain unverified.
 
 | Resource | Potential use | First check |
 |---|---|---|

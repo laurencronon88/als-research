@@ -12,6 +12,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 [Analysis of 60 human vesicle samples](studies/02-vesicle-results.md) · We compared two microRNAs with assay background. Spinal miR-9-5p was measurable, but ALS and control samples ran on separate cartridges. These data cannot establish whether neurons release more microRNA in sporadic ALS.
 
+[Whole spinal cord comparison](studies/02-lumbar.md) · Both assay runs showed lower median miR-9-5p in a provisional sporadic subset. The small groups and differences in tissue composition limit what we can infer.
+
 ## Study 01 · On hold
 
 TDP-43 normally helps cells assemble RNA instructions. When that work breaks down, cells can include segments they usually skip. One affected gene, UNC13A, helps nerve cells communicate.
@@ -19,6 +21,8 @@ TDP-43 normally helps cells assemble RNA instructions. When that work breaks dow
 **Among people with sporadic ALS whose lab-grown neurons show similar levels of TDP-43 dysfunction, do those with fewer UNC13A errors lose daily function more slowly?**
 
 **Decision on 14 December 2026** · The [proposed analysis](studies/01-unc13a.md) is on hold. The original study detected no group change in UNC13A splicing in sporadic ALS neurons. We need to know how much reliable variation remains between donors. See the [evidence and next decision](studies/01-feasibility.md). No UNC13A measurements have been analyzed here.
+
+## Research questions
 
 | Question | Starting point |
 |---|---|
