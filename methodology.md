@@ -1,6 +1,8 @@
 # How to read and update this project
 
-This is a targeted, AI-assisted review of selected studies and source pages through 14 December 2026. Some assessments rely on abstracts. There was no exhaustive search, duplicate screening, independent review or pooled analysis. The historical essay and sample inventory have not had a line-by-line audit.
+Follow the [registry update rules](hypothesis-registry.md#update-rules) when recording new predictions or revising a judgment.
+
+This is a targeted, AI-assisted review of selected studies and source pages through 15 December 2026. Some assessments rely on abstracts. There was no exhaustive search, duplicate screening, independent review or pooled analysis. The historical essay and sample inventory have not had a line-by-line audit.
 
 For a new claim, record the source, date, study population, biological material, comparison, endpoint, result, uncertainty and strongest alternative explanation. Flag preprints and sponsor reports. Check corrections and later versions before relying on them.
 
