@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[New analysis of 128 sporadic ALS cell lines](studies/03-line-analysis.md) · Higher nuclear CHMP7 early in culture tracked with fewer POM121 spots later. The study cannot establish what starts ALS in people.
+
 [Does miR-9-5p fall before TDP-43 fails?](studies/02-timing.md) Researchers found lower levels in surviving spinal neurons even when TDP-43 appeared nuclear. Its location alone cannot tell us whether it was still doing its job.
 
 [Study 02](studies/02-spared-neurons.md) asks whether neurons that control eye movement avoid TDP-43 errors or preserve other molecular functions despite those errors. Our [public sample audit](studies/GSE115130.csv) found three cases with both regions sampled. These records cannot directly answer the microRNA question.

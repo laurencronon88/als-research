@@ -43,6 +43,8 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H024](#h024) | 2026-12-15 | Nuclear pore damage first | Supported | Moderate |
 | [H025](#h025) | 2026-12-15 | Selective molecular recovery | Supported | Moderate |
 | [H026](#h026) | 2026-12-15 | Protection through pore maintenance | Active | Low |
+| [H027](#h027) | 2026-12-15 | SmD1 and CHMP7 entry | Supported | Moderate |
+| [H028](#h028) | 2026-12-15 | Resistance after CHMP7 accumulation | Active | Low |
 
 ## Decision history
 
@@ -57,6 +59,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-15 | H015, H019–H023 | [Surviving-cell review](studies/02-timing.md) weakened a composition-only explanation. Kept all four causal alternatives open. |
 | 2026-12-15 | H024–H026 | Separated [published pore findings](hypotheses.md) from the proposed within-donor resistance comparison. |
 | 2026-12-15 | H026 | [RNA comparison](studies/03-pore.md) found the POM121 and SUN1 direction also in unpaired controls. Active and low confidence retained. Prioritize localization over abundance. |
+| 2026-12-15 | H024, H026–H028 | [128-line reanalysis](studies/03-line-analysis.md) supports the model association in the original cohort. Retained H026 at low confidence. Added the published SmD1 finding separately from the regional prediction. |
 
 ## Entries
 
@@ -345,6 +348,28 @@ Relatively spared motor neurons maintain nuclear pores better than susceptible n
 - **Counterevidence or limit.** No direct paired evidence is established here. The populations may differ in baseline pore abundance.
 - **What would change the assessment.** Comparable pore injury in both regions after accounting for baseline differences would weaken this resistance mechanism.
 - **Next check.** [Paired transcript comparison](studies/03-pore.md) completed. Verify regional coverage for nuclear CHMP7 protein, pore-localized POM121 and independent splicing measurements in confirmed sporadic cases and controls.
+
+### H027
+
+**SmD1 and CHMP7 entry** · Proposed 2026-12-15 · Published model result · Supported · Moderate confidence
+
+Disrupted SmD1-dependent RNA processing can promote nuclear CHMP7 accumulation in studied neuronal models.
+
+- **Evidence.** [Neuron study](https://doi.org/10.1016/j.neuron.2024.10.007) reports effects on localization and STMN2 processing in cultured cells.
+- **Counterevidence or limit.** Small rescue experiments. Altered nuclear permeability may also contribute. The initial trigger in people remains unknown.
+- **What would change the assessment.** Independent failure to reproduce the localization change in comparable models would weaken the claim.
+- **Next check.** Seek independent lines with early SmD1 and CHMP7 measurements. The 128-line analysis did not test SmD1.
+
+### H028
+
+**Resistance after CHMP7 accumulation** · Proposed 2026-12-15 · Project inference · Active · Low confidence
+
+At comparable nuclear CHMP7 burden, relatively spared neurons retain more pore-localized POM121 than vulnerable neurons after accounting for regional differences in controls.
+
+- **Evidence.** [Cell-line analysis](studies/03-line-analysis.md) suggests that POM121 variation may carry information about RNA processing beyond early CHMP7. It does not compare regions.
+- **Counterevidence or limit.** [Control RNA patterns](studies/03-pore.md) show baseline regional differences. Differences in cell survival could also bias comparisons.
+- **What would change the assessment.** Similar POM121 loss at comparable CHMP7 burden in both regions would weaken this particular explanation.
+- **Next check.** Verify paired protein coverage and comparable CHMP7 ranges. Separate this prediction from reduced CHMP7 entry itself.
 
 ## Update rules
 

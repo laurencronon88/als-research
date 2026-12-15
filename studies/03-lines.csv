@@ -1,0 +1,7 @@
+comparison,n,rank_correlation,bootstrap_low,bootstrap_high,leave_one_out_min,leave_one_out_max
+CHMP7_18 vs POM121_32,128,-0.5886,-0.6986,-0.4476,-0.6034,-0.5791
+CHMP7_18 vs POM121_32 given POM121_18,128,-0.5883,-0.6994,-0.4482,-0.6028,-0.5787
+CHMP7_18 vs truncated_STMN2_60,128,0.3193,0.1349,0.4808,0.3041,0.3397
+POM121_32 vs truncated_STMN2_60,128,-0.3541,-0.5014,-0.1894,-0.3731,-0.3397
+POM121_32 vs truncated_STMN2_60 given CHMP7_18 and POM121_18,128,-0.2215,-0.3764,-0.0565,-0.2446,-0.1979
+POM121_32 vs truncated_STMN2_60 given both day 18 measures and truncated_STMN2_32,128,-0.2354,-0.3885,-0.0711,-0.2553,-0.213
