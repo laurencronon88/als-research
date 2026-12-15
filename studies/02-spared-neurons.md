@@ -2,6 +2,8 @@
 
 14 December 2026 · Public sample metadata reviewed. Molecular analysis pending. The first question is whether the same neurons show both an RNA processing error and retention of a candidate protective signal.
 
+See the [regulation and survival review](02-microrna-regulation.md) for evidence on processing, release and the consequences of excess miR-124.
+
 ## What the human evidence says
 
 [McLellan and colleagues, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13021698/) measured two small regulatory RNAs, miR-9-5p and miR-124-3p. Both were lower in cervical spinal motor neurons in ALS than in controls, including neurons without obvious TDP-43 inclusions. The authors detected no significant reduction in oculomotor neurons, which control eye movement. They also saw no loss of nuclear TDP-43 or cytoplasmic inclusions in the sampled oculomotor neurons.

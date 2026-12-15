@@ -4,6 +4,8 @@
 
 [Study 02](studies/02-spared-neurons.md) documents three overlapping cases in a public series. The next step is to establish how many sporadic cases and controls in the microRNA study have both regions and whether a functional TDP-43 readout is available in the same cells.
 
+[MicroRNA evidence review](studies/02-microrna-regulation.md) · Check whether the same donors have measurements of precursor and mature RNA. Keep fluid biomarkers separate from cellular measurements. Defer any conclusion about which direction of change would help.
+
 ## Study 01 · Conditional plan for UNC13A
 
 | Order | Deliverable | Decision |

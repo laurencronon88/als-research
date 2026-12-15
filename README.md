@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 [Study 02](studies/02-spared-neurons.md) asks whether neurons that control eye movement avoid TDP-43 errors or preserve other molecular functions despite those errors. Our [public sample audit](studies/GSE115130.csv) found three cases with both regions sampled. These records cannot directly answer the microRNA question.
 
+[What regulates these microRNAs?](studies/02-microrna-regulation.md) Lower levels inside spinal neurons could reflect changes in production, processing, breakdown or release. Studies in ALS models give conflicting signals about raising miR-124. We are prioritizing the cause of the difference.
+
 ## Study 01 · On hold
 
 TDP-43 normally helps cells assemble RNA instructions. When that work breaks down, cells can include segments they usually skip. One affected gene, UNC13A, helps nerve cells communicate.

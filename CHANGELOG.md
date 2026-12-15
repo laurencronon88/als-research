@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · MicroRNA regulation
+
+Reviewed [evidence for processing, release and survival](studies/02-microrna-regulation.md). Added conflicting findings from ALS models and distinguished changes in fluid biomarkers from clinical outcomes.
+
 ## 14 December 2026 · Spared motor neurons
 
 Added [Study 02](studies/02-spared-neurons.md), a source-linked sample inventory and a reproducible count of overlapping cases. Excluded this series from direct testing of mature microRNA differences.
