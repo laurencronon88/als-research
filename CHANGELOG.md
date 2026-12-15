@@ -1,5 +1,9 @@
 # Change log
 
+## 15 December 2026 · Surviving cells and timing
+
+Checked [paired donor coverage and direction of effect](studies/02-timing.md). Flagged different normalization references and an unresolved subgroup count. Separated published expression estimates from our own counts.
+
 ## 14 December 2026 · Whole spinal tissue
 
 Added a [second dataset check](studies/02-lumbar.md) with provisional subgroup labels and cartridge-specific medians.

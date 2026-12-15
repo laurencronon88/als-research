@@ -4,6 +4,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[Does miR-9-5p fall before TDP-43 fails?](studies/02-timing.md) Researchers found lower levels in surviving spinal neurons even when TDP-43 appeared nuclear. Its location alone cannot tell us whether it was still doing its job.
+
 [Study 02](studies/02-spared-neurons.md) asks whether neurons that control eye movement avoid TDP-43 errors or preserve other molecular functions despite those errors. Our [public sample audit](studies/GSE115130.csv) found three cases with both regions sampled. These records cannot directly answer the microRNA question.
 
 [What regulates these microRNAs?](studies/02-microrna-regulation.md) Lower levels inside spinal neurons could reflect changes in production, processing, breakdown or release. Studies in ALS models give conflicting signals about raising miR-124. We are prioritizing the cause of the difference.

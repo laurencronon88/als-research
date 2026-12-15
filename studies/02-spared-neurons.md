@@ -47,7 +47,9 @@ No single postmortem measurement can establish recovery, timing, causation or an
 
 ## First question for the investigators
 
-How many confirmed sporadic cases and controls contributed both regions? Are donor-level paired summaries available for both microRNAs, and was a functional TDP-43 splicing marker recorded in the same cells? Aggregate counts and a description of the measurements would suffice.
+The [paired coverage audit and timing review](02-timing.md) resolves the Table S1 counts and identifies a discrepancy. The two regions use different reference RNAs. Apply the proposed interaction analysis only after validating measurement comparability.
+
+Which donors were included in figure 4a versus figure 6? Are donor-level paired summaries available for both microRNAs, and was a functional TDP-43 splicing marker recorded in the same cells? Aggregate counts and a description of the measurements would suffice.
 
 ## Review limits
 
