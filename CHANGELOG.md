@@ -1,5 +1,9 @@
 # Change log
 
+## 15 December 2026 · H026 RNA comparison
+
+Added [paired ALS RNA ratios and unpaired control summaries](studies/03-pore.md). The primary protein question remains open.
+
 ## 15 December 2026 · Hypothesis registry
 
 Added the [first 26 entries](hypothesis-registry.md) with retrospective dates, decision history, evidence limits and criteria for revising each claim.

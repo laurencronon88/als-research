@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Current priority · Spared motor neurons
 
+[H026 feasibility check](studies/03-pore.md) · Seek paired protein localization and splicing data. Control RNA levels also differ by region.
+
 [Whole lumbar tissue comparison](studies/02-lumbar.md) · Verify provisional sporadic labels and prioritize cell-specific measurements to address changes in tissue composition.
 
 [Study 02 timing review](studies/02-timing.md) · Table S1 shows paired miR-9-5p coverage for seven sporadic ALS donors and four controls. Clarify the subgroup count discrepancy. Prioritize functional splicing measurements in the same spinal neurons with nuclear TDP-43.
