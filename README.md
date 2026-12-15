@@ -8,7 +8,7 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 [What regulates these microRNAs?](studies/02-microrna-regulation.md) Lower levels inside spinal neurons could reflect changes in production, processing, breakdown or release. Studies in ALS models give conflicting signals about raising miR-124. We are prioritizing the cause of the difference.
 
-[Can existing human data distinguish release from reduced production?](studies/02-vesicle-audit.md) We verified assay metadata for 52 of 60 extracellular vesicle samples. The spinal samples we could verify separate by both disease group and assay cartridge, limiting interpretation.
+[Analysis of 60 human vesicle samples](studies/02-vesicle-results.md) · We compared two microRNAs with assay background. Spinal miR-9-5p was measurable, but ALS and control samples ran on separate cartridges. These data cannot establish whether neurons release more microRNA in sporadic ALS.
 
 ## Study 01 · On hold
 

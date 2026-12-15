@@ -14,4 +14,4 @@ Record release, data owner, terms, eligible donor count, missing fields and over
 
 ## Sample-level reviews
 
-[GSE179819](studies/02-vesicle-audit.md) covers vesicles from serum and postmortem tissue. Eight of 60 sample records still need group and cartridge verification. [GSE115130](studies/02-spared-neurons.md) covers pooled neurons and lacks direct mature microRNA measurements.
+[GSE179819](studies/02-vesicle-audit.md) covers vesicles from serum and postmortem tissue. All 60 sample records were verified. See the [probe results](studies/02-vesicle-results.md). [GSE115130](studies/02-spared-neurons.md) covers pooled neurons and lacks direct mature microRNA measurements.

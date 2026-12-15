@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · Molecular measurements
+
+Resolved eight missing records and checked all 60 raw files. Added [two-probe results](studies/02-vesicle-results.md), raw background checks, within-cartridge comparisons and reproducible code. Supersedes the partial layout audit.
+
 ## 14 December 2026 · Assay layout
 
 Added a [60-sample extracellular vesicle inventory and partial cartridge audit](studies/02-vesicle-audit.md). Documented the failed precursor measurement in earlier human tissue work and the limits of inferring release from fluid measurements.

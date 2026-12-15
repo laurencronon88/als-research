@@ -1,0 +1,5 @@
+tissue,cartridge,target,ALS_n,ALS_normalized,ALS_raw,ALS_above1,ALS_above2,Ctrl_n,Ctrl_normalized,Ctrl_raw,Ctrl_above1,Ctrl_above2,delta,loo_min,loo_max,permutation_p
+Frontal Cortex,3rd,hsa-miR-124-3p,6,5.725,6.0,0,0,6,8.975,10.0,1,0,-3.25,-4.005,-2.495,0.12987
+Frontal Cortex,3rd,hsa-miR-9-5p,6,18.14,20.0,5,5,6,12.865,14.0,3,1,5.275,3.345,7.205,0.158009
+Serum,5th,hsa-miR-124-3p,4,9.26,9.5,1,1,8,5.305,6.0,2,0,3.955,2.665,5.245,0.369697
+Serum,5th,hsa-miR-9-5p,4,5.125,5.5,0,0,8,8.15,8.5,0,0,-3.025,-4.715,-1.335,0.234343
