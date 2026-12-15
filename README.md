@@ -11,6 +11,7 @@ Plain-language research notes on sporadic (non-familial) ALS, also called motor 
 | [Sporadic ALS causes and cures](Sporadic%20ALS%20causes%20and%20cures.md) | A sourced review of what is known about sporadic ALS, followed by a proposed cause and the most plausible paths to a cure. About 5,600 words. |
 | Early blood test for sporadic ALS, study proposal ([PDF](Early%20blood%20test%20for%20sporadic%20ALS%20-%20study%20proposal.pdf), [text](Early%20blood%20test%20for%20sporadic%20ALS%20-%20study%20proposal.md)) | A four-page proposal for one specific study: testing stored blood for an early, ALS-specific marker. |
 | [Sources of repeat blood samples](Sources%20of%20repeat%20blood%20samples.md) | A list of long-running studies that hold blood taken from the same people more than once, which an early blood test needs for validation. |
+| [Where ALS blood tests stand](Where%20ALS%20blood%20tests%20stand.md) | A plain-language summary of each blood and spinal-fluid marker being studied, why progress is slow, and who funds the work. |
 
 ## The short version
 
