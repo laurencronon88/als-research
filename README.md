@@ -34,7 +34,7 @@ If you work in this field and can answer, correct an error, or point to work tha
 
 **14 December 2026.** A second funder-side scientist replied. A list of [sources of repeat blood samples](Sources%20of%20repeat%20blood%20samples.md) was added.
 
-**14 December 2026: a research round that did not run.** A deeper round of AI-assisted research was planned on three questions: what first sets off the TDP-43 failure in people with no family history, how researchers are trying to repair that failure directly, and what protects some people or slows the disease in them. The AI tool (Claude, made by Anthropic) drew up a detailed list of technical questions for that research. An automated safety filter in the tool stopped the request before any research ran, and the tool then declined to write out the detailed questions again when asked. No findings were produced or withheld. The three questions remain open here for anyone able to take them further.
+**14 December 2026: a research round that did not run.** A deeper round of AI-assisted research was planned on three questions: what first sets off the TDP-43 failure in people with no family history, how researchers are trying to repair that failure directly, and what protects some people or slows the disease in them. The AI tool (Claude, made by Anthropic) drew up a detailed list of technical questions for that research. An automated safety filter in the tool stopped the request before any research ran. The detailed questions were never shown to anyone, and the tool declined to write them out when asked. No findings were produced or withheld. The three questions remain open here for anyone able to take them further.
 
 ## For families living with ALS
 
