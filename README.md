@@ -8,7 +8,7 @@ TDP-43 normally helps cells assemble RNA instructions. When that work breaks dow
 
 **Among people with sporadic ALS whose lab-grown neurons show similar levels of TDP-43 dysfunction, do those with fewer UNC13A errors lose daily function more slowly?**
 
-This is a [proposed analysis](studies/01-unc13a.md). The first task is to verify that the same donors have usable molecular measurements and follow-up. No donor data have been analyzed here.
+**Decision on 14 December 2026** · The [proposed analysis](studies/01-unc13a.md) is on hold. The original study detected no group change in UNC13A splicing in sporadic ALS neurons. We need to know how much reliable variation remains between donors. See the [evidence and next decision](studies/01-feasibility.md). No donor records have been analyzed here.
 
 | Question | Starting point |
 |---|---|

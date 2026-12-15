@@ -2,7 +2,7 @@
 
 | Order | Deliverable | Decision |
 |---|---|---|
-| 1 | Compare [Study 01](studies/01-unc13a.md) with existing analyses and complete the [field inventory](datasets.md). | Replicate if already tested. Stop if molecular and clinical records cannot be linked. |
+| 1 | [Prior work reviewed](studies/01-feasibility.md). Obtain aggregate assay reliability and linked donor counts. | Hold Study 01 until the proposed exposure is measurable and records can be linked. |
 | 2 | Obtain review from an ALS RNA researcher and a longitudinal statistician. Record limitations and freeze the analysis plan. | Proceed only with adequate precision and approved access. |
 | 3 | Estimate functional change, report uncertainty and test alternative explanations. | Seek independent replication if robust. Report negative and inconclusive results too. |
 | 4 | Compare with tissue evidence and model studies. | Consider follow-up with a specialist lab only where the human and model evidence agree. |

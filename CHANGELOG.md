@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · Feasibility review
+
+Paused the UNC13A progression analysis after checking the original RNA study, the longitudinal subgroup preprint and a tissue study. Added a [decision record and aggregate data inquiry](studies/01-feasibility.md).
+
 ## 14 December 2026 · Research revision
 
 - Prioritized variation in function among people with sporadic ALS. Added a study design, evidence review, data inventory and criteria for stopping.
