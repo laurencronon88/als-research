@@ -32,6 +32,10 @@ If you work in this field and can answer, correct an error, or point to work tha
 
 **12 December 2026.** I wrote to two research groups about this question. One replied. Work on a blood version of the TDP-43 marker test is in progress, and results are being prepared for publication. I'll update this page when they're published.
 
+**14 December 2026.** A second funder-side scientist replied. A list of [sources of repeat blood samples](Sources%20of%20repeat%20blood%20samples.md) was added.
+
+**14 December 2026: a research round that did not run.** A deeper round of AI-assisted research was planned on three questions: what first sets off the TDP-43 failure in people with no family history, how researchers are trying to repair that failure directly, and what protects some people or slows the disease in them. The AI tool (Claude, made by Anthropic) drew up a detailed list of technical questions for that research. An automated safety filter in the tool stopped the request before any research ran, and the tool then declined to write out the detailed questions again when asked. No findings were produced or withheld. The three questions remain open here for anyone able to take them further.
+
 ## For families living with ALS
 
 These notes are about research, not care. The treatments with the best evidence today are riluzole, breathing support (non-invasive ventilation) and care from a specialist multidisciplinary ALS clinic. Please talk to your care team about anything you read here.
