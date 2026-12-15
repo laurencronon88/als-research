@@ -11,7 +11,7 @@ A blood test for early ALS has to be checked against two kinds of samples that a
 
 Target ALS, a major funder, says that limited access to well-characterised samples collected over time [has slowed biomarker progress](https://targetals.org/research/longitudinal-biofluids-core/).
 
-This page lists collections that hold such samples. It is a starting list for researchers, drawn from each collection's public pages. Researchers in the field may already know all of them.
+These are leads from public descriptions. No collection has been verified here to have enough usable paired samples from people with confirmed sporadic ALS. Cohort sizes cannot be added across overlapping studies.
 
 ## The short version
 
@@ -29,7 +29,7 @@ This page lists collections that hold such samples. It is a starting list for re
 | [Northern Sweden Health and Disease Study](https://www.umu.se/en/research/infrastructure/nshds/) (Umeå University) | About 150,000 | Around 65,000 people have repeat samples. In its main programme people are sampled at ages 40, 50 and 60. | Indirect. It is [part of EPIC](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11790227/), whose [EPIC4ND project](https://ora.ox.ac.uk/objects/uuid:1be08404-5e14-4c5a-8121-db4d14bf9c4d/files/rt722hc55f) includes 199 people who later developed ALS. | [Generally in collaboration with local researchers](https://umu.se/en/biobank-research-unit/research/northern-sweden-health-and-disease-study-vip-monica-and-the-mammography-screening-project). Plasma was frozen within an hour of collection. |
 | [ARIC study](https://biolincc.nhlbi.nih.gov/studies/aric-non) (US, heart disease) | Adults aged 45 to 64 at enrolment | Exams every three years from 1987 to 1998, with later visits | None found | Request to the study's committee. Plasma requests are [normally limited to a small volume](https://aric.cscc.unc.edu/aric9/sites/default/files/publications/policies/ARIC%20Biospeciment%20Approval%20and%20Distribution%20Policy_20251124.pdf). |
 
-The Swedish collection stands out. Sampling at fixed ages ten years apart, with plasma frozen quickly, is close to what a study of a slowly developing marker needs.
+Ask the Swedish investigators how many eventual cases have two usable samples with dates relative to onset. Membership in EPIC alone cannot answer this.
 
 ## Long-running studies of healthy ageing
 

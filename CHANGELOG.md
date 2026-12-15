@@ -1,0 +1,16 @@
+# Change log
+
+## 14 December 2026 · Research revision
+
+- Prioritized variation in function among people with sporadic ALS. Added a study design, evidence review, data inventory and criteria for stopping.
+- Updated the Danish EPIC reference to the [journal article](https://pubmed.ncbi.nlm.nih.gov/42825398/). A difference between groups before diagnosis does not establish when symptoms began or how early an individual can be identified.
+- Replaced the text blood proposal. Retained the historical PDF and essay. The essay's single bottleneck, timing forecasts and treatment hierarchy are hypotheses or opinions. Riluzole has [randomized survival evidence](https://pubmed.ncbi.nlm.nih.gov/8302340/). Results in genetic ALS cannot establish reversal in sporadic ALS. Strength gains alone cannot show axon regrowth.
+
+## Original project notes
+
+
+**12 December 2026.** I wrote to two research groups about this question. One replied. Work on a blood version of the TDP-43 marker test is in progress, and results are being prepared for publication. I'll update this page when they're published.
+
+**14 December 2026.** A second funder-side scientist replied. A list of [sources of repeat blood samples](Sources%20of%20repeat%20blood%20samples.md) was added.
+
+**14 December 2026: a research round that did not run.** A deeper round of AI-assisted research was planned on three questions: what first sets off the TDP-43 failure in people with no family history, how researchers are trying to repair that failure directly, and what protects some people or slows the disease in them. The AI tool (Claude, made by Anthropic) drew up a detailed list of technical questions for that research. An automated safety filter in the tool stopped the request before any research ran. The detailed questions were never shown to anyone, and the tool declined to write them out when asked. No findings were produced or withheld. The three questions remain open here for anyone able to take them further.
