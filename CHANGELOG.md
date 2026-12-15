@@ -1,5 +1,9 @@
 # Change log
 
+## 15 December 2026 · Hypothesis registry
+
+Added the [first 26 entries](hypothesis-registry.md) with retrospective dates, decision history, evidence limits and criteria for revising each claim.
+
 ## 15 December 2026 · Surviving cells and timing
 
 Checked [paired donor coverage and direction of effect](studies/02-timing.md). Flagged different normalization references and an unresolved subgroup count. Separated published expression estimates from our own counts.

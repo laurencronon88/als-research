@@ -1,5 +1,7 @@
 # Sporadic ALS research
 
+[Hypothesis registry](hypothesis-registry.md) · Track proposed explanations, evidence against them and the decisions that changed our priorities.
+
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
 ## Why are some motor neurons relatively spared?

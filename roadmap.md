@@ -1,5 +1,7 @@
 # Research roadmap
 
+Use the [hypothesis registry](hypothesis-registry.md) to track which predictions each analysis tests.
+
 ## Current priority · Spared motor neurons
 
 [Whole lumbar tissue comparison](studies/02-lumbar.md) · Verify provisional sporadic labels and prioritize cell-specific measurements to address changes in tissue composition.
