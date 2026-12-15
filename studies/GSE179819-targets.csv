@@ -1,0 +1,121 @@
+accession,tissue,group,cartridge,target,normalized,raw,above1,above2
+GSM5434690,Spinal Cord,ALS,1st,hsa-miR-124-3p,8.56,8,0,0
+GSM5434690,Spinal Cord,ALS,1st,hsa-miR-9-5p,44.93,42,1,1
+GSM5434691,Spinal Cord,ALS,1st,hsa-miR-124-3p,9.46,9,0,0
+GSM5434691,Spinal Cord,ALS,1st,hsa-miR-9-5p,69.41,66,1,1
+GSM5434692,Spinal Cord,ALS,1st,hsa-miR-124-3p,8.3,7,0,0
+GSM5434692,Spinal Cord,ALS,1st,hsa-miR-9-5p,39.15,33,1,1
+GSM5434693,Spinal Cord,ALS,1st,hsa-miR-124-3p,5.6,4,0,0
+GSM5434693,Spinal Cord,ALS,1st,hsa-miR-9-5p,51.79,37,1,1
+GSM5434694,Spinal Cord,ALS,1st,hsa-miR-124-3p,8.04,4,0,0
+GSM5434694,Spinal Cord,ALS,1st,hsa-miR-9-5p,60.3,30,1,1
+GSM5434695,Spinal Cord,ALS,1st,hsa-miR-124-3p,7.65,6,0,0
+GSM5434695,Spinal Cord,ALS,1st,hsa-miR-9-5p,42.09,33,1,1
+GSM5434696,Spinal Cord,ALS,1st,hsa-miR-124-3p,8.44,9,0,0
+GSM5434696,Spinal Cord,ALS,1st,hsa-miR-9-5p,15.95,17,1,0
+GSM5434697,Spinal Cord,ALS,1st,hsa-miR-124-3p,4.46,4,0,0
+GSM5434697,Spinal Cord,ALS,1st,hsa-miR-9-5p,72.48,65,1,1
+GSM5434698,Spinal Cord,ALS,1st,hsa-miR-124-3p,7.25,7,0,0
+GSM5434698,Spinal Cord,ALS,1st,hsa-miR-9-5p,13.46,13,1,0
+GSM5434699,Spinal Cord,ALS,1st,hsa-miR-124-3p,10.84,8,0,0
+GSM5434699,Spinal Cord,ALS,1st,hsa-miR-9-5p,35.21,26,1,1
+GSM5434700,Spinal Cord,ALS,1st,hsa-miR-124-3p,13.33,9,0,0
+GSM5434700,Spinal Cord,ALS,1st,hsa-miR-9-5p,81.49,55,1,1
+GSM5434701,Spinal Cord,ALS,1st,hsa-miR-124-3p,7.33,6,0,0
+GSM5434701,Spinal Cord,ALS,1st,hsa-miR-9-5p,21.99,18,1,1
+GSM5434702,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,4.32,4,0,0
+GSM5434702,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,30.25,28,1,1
+GSM5434703,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,5.22,5,0,0
+GSM5434703,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,60.52,58,1,1
+GSM5434704,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,7.2,7,0,0
+GSM5434704,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,38.05,37,1,1
+GSM5434705,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,8.63,7,0,0
+GSM5434705,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,82.58,67,1,1
+GSM5434706,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,8.31,9,0,0
+GSM5434706,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,21.24,23,1,1
+GSM5434707,Spinal Cord,Ctrl,2nd,hsa-miR-124-3p,6.51,7,0,0
+GSM5434707,Spinal Cord,Ctrl,2nd,hsa-miR-9-5p,35.35,38,1,1
+GSM5434708,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,9.8,9,0,0
+GSM5434708,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,25.04,23,1,1
+GSM5434709,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,8.64,7,0,0
+GSM5434709,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,14.82,12,1,0
+GSM5434710,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,12.59,10,0,0
+GSM5434710,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,16.37,13,0,0
+GSM5434711,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,4.66,5,0,0
+GSM5434711,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,20.48,22,1,1
+GSM5434712,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,7.74,9,0,0
+GSM5434712,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,12.03,14,0,0
+GSM5434713,Frontal Cortex,ALS,2nd,hsa-miR-124-3p,7.36,9,0,0
+GSM5434713,Frontal Cortex,ALS,2nd,hsa-miR-9-5p,20.45,25,1,1
+GSM5434714,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,6.48,8,0,0
+GSM5434714,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,16.21,20,1,1
+GSM5434715,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,4.97,5,0,0
+GSM5434715,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,20.88,21,1,1
+GSM5434716,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,7.7,7,0,0
+GSM5434716,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,22.0,20,1,1
+GSM5434717,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,6.68,6,0,0
+GSM5434717,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,11.14,10,0,0
+GSM5434718,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,3.9,4,0,0
+GSM5434718,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,14.63,15,1,1
+GSM5434719,Frontal Cortex,ALS,3rd,hsa-miR-124-3p,4.82,6,0,0
+GSM5434719,Frontal Cortex,ALS,3rd,hsa-miR-9-5p,20.07,25,1,1
+GSM5434720,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,9.65,12,0,0
+GSM5434720,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,12.86,16,1,0
+GSM5434721,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,3.68,4,0,0
+GSM5434721,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,12.87,14,0,0
+GSM5434722,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,14.56,12,1,0
+GSM5434722,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,95.88,79,1,1
+GSM5434723,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,12.82,13,0,0
+GSM5434723,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,13.8,14,0,0
+GSM5434724,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,8.3,8,0,0
+GSM5434724,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,9.34,9,0,0
+GSM5434725,Frontal Cortex,Ctrl,3rd,hsa-miR-124-3p,3.51,4,0,0
+GSM5434725,Frontal Cortex,Ctrl,3rd,hsa-miR-9-5p,12.29,14,1,0
+GSM5434726,Frontal Cortex,Ctrl,4th,hsa-miR-124-3p,6.17,7,0,0
+GSM5434726,Frontal Cortex,Ctrl,4th,hsa-miR-9-5p,16.75,19,1,0
+GSM5434727,Frontal Cortex,Ctrl,4th,hsa-miR-124-3p,7.43,10,0,0
+GSM5434727,Frontal Cortex,Ctrl,4th,hsa-miR-9-5p,25.99,35,1,1
+GSM5434728,Serum,ALS,4th,hsa-miR-124-3p,9.57,11,0,0
+GSM5434728,Serum,ALS,4th,hsa-miR-9-5p,10.44,12,0,0
+GSM5434729,Serum,ALS,4th,hsa-miR-124-3p,12.09,13,0,0
+GSM5434729,Serum,ALS,4th,hsa-miR-9-5p,7.44,8,0,0
+GSM5434730,Serum,ALS,4th,hsa-miR-124-3p,12.8,14,0,0
+GSM5434730,Serum,ALS,4th,hsa-miR-9-5p,8.23,9,0,0
+GSM5434731,Serum,ALS,4th,hsa-miR-124-3p,11.28,13,0,0
+GSM5434731,Serum,ALS,4th,hsa-miR-9-5p,10.41,12,0,0
+GSM5434732,Serum,ALS,4th,hsa-miR-124-3p,17.27,19,1,1
+GSM5434732,Serum,ALS,4th,hsa-miR-9-5p,7.27,8,0,0
+GSM5434733,Serum,ALS,4th,hsa-miR-124-3p,11.59,12,0,0
+GSM5434733,Serum,ALS,4th,hsa-miR-9-5p,18.35,19,1,0
+GSM5434734,Serum,ALS,4th,hsa-miR-124-3p,12.19,12,0,0
+GSM5434734,Serum,ALS,4th,hsa-miR-9-5p,12.19,12,0,0
+GSM5434735,Serum,ALS,4th,hsa-miR-124-3p,6.84,8,0,0
+GSM5434735,Serum,ALS,4th,hsa-miR-9-5p,8.56,10,0,0
+GSM5434736,Serum,ALS,4th,hsa-miR-124-3p,9.07,9,0,0
+GSM5434736,Serum,ALS,4th,hsa-miR-9-5p,8.07,8,0,0
+GSM5434737,Serum,ALS,4th,hsa-miR-124-3p,10.14,10,0,0
+GSM5434737,Serum,ALS,4th,hsa-miR-9-5p,9.13,9,0,0
+GSM5434738,Serum,ALS,5th,hsa-miR-124-3p,7.97,9,0,0
+GSM5434738,Serum,ALS,5th,hsa-miR-9-5p,5.31,6,0,0
+GSM5434739,Serum,ALS,5th,hsa-miR-124-3p,7.63,7,0,0
+GSM5434739,Serum,ALS,5th,hsa-miR-9-5p,8.73,8,0,0
+GSM5434740,Serum,ALS,5th,hsa-miR-124-3p,10.55,10,0,0
+GSM5434740,Serum,ALS,5th,hsa-miR-9-5p,4.22,4,0,0
+GSM5434741,Serum,ALS,5th,hsa-miR-124-3p,18.76,19,1,1
+GSM5434741,Serum,ALS,5th,hsa-miR-9-5p,4.94,5,0,0
+GSM5434742,Serum,Ctrl,5th,hsa-miR-124-3p,5.5,6,0,0
+GSM5434742,Serum,Ctrl,5th,hsa-miR-9-5p,2.75,3,0,0
+GSM5434743,Serum,Ctrl,5th,hsa-miR-124-3p,4.92,6,0,0
+GSM5434743,Serum,Ctrl,5th,hsa-miR-9-5p,9.84,12,0,0
+GSM5434744,Serum,Ctrl,5th,hsa-miR-124-3p,3.75,4,0,0
+GSM5434744,Serum,Ctrl,5th,hsa-miR-9-5p,5.63,6,0,0
+GSM5434745,Serum,Ctrl,5th,hsa-miR-124-3p,12.38,11,1,0
+GSM5434745,Serum,Ctrl,5th,hsa-miR-9-5p,5.63,5,0,0
+GSM5434746,Serum,Ctrl,5th,hsa-miR-124-3p,16.39,17,1,0
+GSM5434746,Serum,Ctrl,5th,hsa-miR-9-5p,11.57,12,0,0
+GSM5434747,Serum,Ctrl,5th,hsa-miR-124-3p,12.89,14,0,0
+GSM5434747,Serum,Ctrl,5th,hsa-miR-9-5p,10.12,11,0,0
+GSM5434748,Serum,Ctrl,5th,hsa-miR-124-3p,4.31,4,0,0
+GSM5434748,Serum,Ctrl,5th,hsa-miR-9-5p,6.46,6,0,0
+GSM5434749,Serum,Ctrl,5th,hsa-miR-124-3p,5.11,6,0,0
+GSM5434749,Serum,Ctrl,5th,hsa-miR-9-5p,10.22,12,0,0
