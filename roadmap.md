@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Current priority · Spared motor neurons
 
+[H027 and H028](studies/03-line-analysis.md) · Check whether relatively spared neurons accumulate less nuclear CHMP7 or retain more pore-localized POM121 at the same CHMP7 burden.
+
 [H026 feasibility check](studies/03-pore.md) · Seek paired protein localization and splicing data. Control RNA levels also differ by region.
 
 [Whole lumbar tissue comparison](studies/02-lumbar.md) · Verify provisional sporadic labels and prioritize cell-specific measurements to address changes in tissue composition.

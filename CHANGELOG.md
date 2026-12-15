@@ -1,5 +1,9 @@
 # Change log
 
+## 15 December 2026 · Nuclear pore mechanisms
+
+Added [128-line correlations and sensitivity checks](studies/03-line-analysis.md), H027 and H028. The earlier tissue cohort remains unclassified for family history.
+
 ## 15 December 2026 · H026 RNA comparison
 
 Added [paired ALS RNA ratios and unpaired control summaries](studies/03-pore.md). The primary protein question remains open.

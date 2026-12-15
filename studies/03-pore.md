@@ -12,7 +12,7 @@
 | POM121 | 1.96 | 1.27 | 1.33 | 6.36 | 12.88 |
 | SUN1 | 3.00 | 1.19 | 3.25 | 8.37 | 18.09 |
 
-- [ALS series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115130) · Divide each donor's oculomotor RPKM by their mean spinal RPKM. A ratio above one indicates higher oculomotor RNA abundance. Three cases contributed both regions. Case 1 contributed two spinal samples. Using either spinal sample alone leaves the direction unchanged for all three genes. Family history was not verified, so these are ALS observations of uncertain subtype.
+- [ALS series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115130) · Divide each donor's oculomotor RPKM by their mean spinal RPKM. A ratio above one indicates higher oculomotor RNA abundance. Three cases contributed both regions. Case 1 contributed two spinal samples. Using either spinal sample alone leaves the direction unchanged for all three genes. [Supplementary Table S1 uses different case numbers and lacks family history](03-line-analysis.md#natural-resistance-remains-open), so these are ALS observations of uncertain subtype.
 - [Control series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93939) · Divide each count by its column total and multiply by one million. Average replicate samples within each donor and region before taking the median. Seven donors contributed spinal samples and twelve contributed oculomotor samples. No donor contributed both regions. Onuf samples are excluded.
 - These studies use different scales and sampling designs. Do not pool them or calculate a disease effect from this table. Cell identity, tissue quality and processing could all contribute. The comparisons are descriptive and do not establish that any difference is reliable in the wider population.
 
