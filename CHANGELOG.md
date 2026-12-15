@@ -1,5 +1,9 @@
 # Change log
 
+## 15 December 2026 · SmD1
+
+Added [human spinal and regional RNA comparisons, donor-level protein coverage and H029–H030](studies/04-smd1.md). Kept the published model result separate from the unconfirmed human mechanism.
+
 ## 15 December 2026 · Nuclear pore mechanisms
 
 Added [128-line correlations and sensitivity checks](studies/03-line-analysis.md), H027 and H028. The earlier tissue cohort remains unclassified for family history.

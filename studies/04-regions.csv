@@ -1,0 +1,4 @@
+gene,series_case,spinal_samples,spinal_mean_RPKM,oculomotor_RPKM,ocular_over_spinal
+SNRPD1,1,2,12.800585,21.174404,1.6542
+SNRPD1,2,1,20.040165,14.651804,0.7311
+SNRPD1,3,1,16.110237,14.408522,0.8944

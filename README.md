@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[SmD1 in human motor neurons](studies/04-smd1.md) · Only one of three matched ALS cases showed higher SNRPD1 RNA in relatively spared neurons. The role of functional SmD1 protein remains unresolved.
+
 [New analysis of 128 sporadic ALS cell lines](studies/03-line-analysis.md) · Higher nuclear CHMP7 early in culture tracked with fewer POM121 spots later. The study cannot establish what starts ALS in people.
 
 [Does miR-9-5p fall before TDP-43 fails?](studies/02-timing.md) Researchers found lower levels in surviving spinal neurons even when TDP-43 appeared nuclear. Its location alone cannot tell us whether it was still doing its job.
