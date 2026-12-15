@@ -56,6 +56,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-14 | H015–H017 | Kept composition and batch effects open after the [lumbar](studies/02-lumbar.md) and [vesicle](studies/02-vesicle-results.md) checks. Separated marker ordering from incremental predictive value. |
 | 2026-12-15 | H015, H019–H023 | [Surviving-cell review](studies/02-timing.md) weakened a composition-only explanation. Kept all four causal alternatives open. |
 | 2026-12-15 | H024–H026 | Separated [published pore findings](hypotheses.md) from the proposed within-donor resistance comparison. |
+| 2026-12-15 | H026 | [RNA comparison](studies/03-pore.md) found the POM121 and SUN1 direction also in unpaired controls. Active and low confidence retained. Prioritize localization over abundance. |
 
 ## Entries
 
@@ -343,7 +344,7 @@ Relatively spared motor neurons maintain nuclear pores better than susceptible n
 - **Evidence.** [Pore studies](hypotheses.md) and [regional sparing](studies/02-spared-neurons.md) motivate this comparison separately.
 - **Counterevidence or limit.** No direct paired evidence is established here. The populations may differ in baseline pore abundance.
 - **What would change the assessment.** Comparable pore injury in both regions after accounting for baseline differences would weaken this resistance mechanism.
-- **Next check.** Check matched regional coverage for nuclear CHMP7, POM121 and an independent splicing readout.
+- **Next check.** [Paired transcript comparison](studies/03-pore.md) completed. Verify regional coverage for nuclear CHMP7 protein, pore-localized POM121 and independent splicing measurements in confirmed sporadic cases and controls.
 
 ## Update rules
 
