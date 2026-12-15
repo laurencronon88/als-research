@@ -1,5 +1,11 @@
 # Research roadmap
 
+## Current priority · Spared motor neurons
+
+[Study 02](studies/02-spared-neurons.md) documents three overlapping cases in a public series. The next step is to establish how many sporadic cases and controls in the microRNA study have both regions and whether a functional TDP-43 readout is available in the same cells.
+
+## Study 01 · Conditional plan for UNC13A
+
 | Order | Deliverable | Decision |
 |---|---|---|
 | 1 | [Prior work reviewed](studies/01-feasibility.md). Obtain aggregate assay reliability and linked donor counts. | Hold Study 01 until the proposed exposure is measurable and records can be linked. |

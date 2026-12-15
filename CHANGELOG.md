@@ -1,5 +1,9 @@
 # Change log
 
+## 14 December 2026 · Spared motor neurons
+
+Added [Study 02](studies/02-spared-neurons.md), a source-linked sample inventory and a reproducible count of overlapping cases. Excluded this series from direct testing of mature microRNA differences.
+
 ## 14 December 2026 · Feasibility review
 
 Paused the UNC13A progression analysis after checking the original RNA study, the longitudinal subgroup preprint and a tissue study. Added a [decision record and aggregate data inquiry](studies/01-feasibility.md).

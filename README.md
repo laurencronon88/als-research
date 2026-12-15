@@ -2,13 +2,17 @@
 
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
-## What should we test first?
+## Why are some motor neurons relatively spared?
+
+[Study 02](studies/02-spared-neurons.md) asks whether neurons that control eye movement avoid TDP-43 errors or preserve other molecular functions despite those errors. Our [public sample audit](studies/GSE115130.csv) found three cases with both regions sampled. These records cannot directly answer the microRNA question.
+
+## Study 01 · On hold
 
 TDP-43 normally helps cells assemble RNA instructions. When that work breaks down, cells can include segments they usually skip. One affected gene, UNC13A, helps nerve cells communicate.
 
 **Among people with sporadic ALS whose lab-grown neurons show similar levels of TDP-43 dysfunction, do those with fewer UNC13A errors lose daily function more slowly?**
 
-**Decision on 14 December 2026** · The [proposed analysis](studies/01-unc13a.md) is on hold. The original study detected no group change in UNC13A splicing in sporadic ALS neurons. We need to know how much reliable variation remains between donors. See the [evidence and next decision](studies/01-feasibility.md). No donor records have been analyzed here.
+**Decision on 14 December 2026** · The [proposed analysis](studies/01-unc13a.md) is on hold. The original study detected no group change in UNC13A splicing in sporadic ALS neurons. We need to know how much reliable variation remains between donors. See the [evidence and next decision](studies/01-feasibility.md). No UNC13A measurements have been analyzed here.
 
 | Question | Starting point |
 |---|---|
