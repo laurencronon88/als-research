@@ -36,6 +36,10 @@ If you work in this field and can answer, correct an error, or point to work tha
 
 These notes are about research, not care. The treatments with the best evidence today are riluzole, breathing support (non-invasive ventilation) and care from a specialist multidisciplinary ALS clinic. Please talk to your care team about anything you read here.
 
+## Sharing and reuse
+
+Everything in this repository is free to copy, share and build on, as long as you credit Lauren Cronon and link back here. It is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full terms are in the [LICENSE](LICENSE) file.
+
 ## Limits
 
 - Written with an AI research tool from published papers, preprints, conference reports and funder pages. Some sources were read only in part, and several recent trial results are company-reported or not yet peer reviewed. The documents flag these where they come up.
