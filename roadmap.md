@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Current priority · Spared motor neurons
 
+[Study 06](studies/06-clearance.md) · Prioritize paired, longitudinal CMA activity and TDP-43-dependent splicing in sporadic donor lines. Separate the onset of RNA errors from visible inclusions.
+
 [Study 05](studies/05-assembly.md) · Seek independent donor-level evidence for LAMP2A preservation before visible injury in sacral motor neurons. Check GEMIN4 RNA and protein in the same donors.
 
 [SmD1 follow-up](studies/04-smd1.md) · Check whether protein assembly and RNA abundance diverge within the same sporadic donor lines. A uniform RNA advantage in spared neurons looks unlikely in the small paired series.

@@ -65,6 +65,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-15 | H024, H026–H028 | [128-line reanalysis](studies/03-line-analysis.md) supports the model association in the original cohort. Retained H026 at low confidence. Added the published SmD1 finding separately from the regional prediction. |
 | 2026-12-15 | H027, H029–H030 | [Human SmD1 review](studies/04-smd1.md) found inconsistent regional RNA direction. Kept H027 restricted to models, weakened H029 and opened H030 as an alternative. |
 | 2026-12-17 | H030–H031 | [Study 05](studies/05-assembly.md) found mixed assembly RNA patterns. Kept H030 at low confidence and added the published clearance hypothesis. |
+| 2026-12-17 | H031 | [Study 06](studies/06-clearance.md) found lower median LAMP2 with mild inclusions but no direct measure of CMA timing. Retained Active, Low. |
 
 ## Entries
 
@@ -407,7 +408,7 @@ Preserved chaperone-mediated autophagy contributes to the relative resistance of
 - **Evidence.** [Garrigos et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13014841/) reported strong LAMP2A staining and predominantly nuclear TDP-43 in these neurons.
 - **Counterevidence or limit.** Staining cannot establish clearance rates or timing. Better health could explain both observations. [Study 05](studies/05-assembly.md) lacks isoform-specific RNA in affected sacral neurons.
 - **What would change the assessment.** Comparable clearance rates before injury in vulnerable and spared neurons despite divergent survival would weaken the hypothesis.
-- **Next check.** Look for independent within-donor comparisons of LAMP2A and TDP-43 in sacral neurons matched for visible injury.
+- **Next check.** Look for independent within-donor comparisons of LAMP2A and TDP-43 in sacral neurons matched for visible injury. [Study 06](studies/06-clearance.md) also prioritizes paired clearance and splicing over staging by visible inclusions alone.
 
 ## Update rules
 
