@@ -1,5 +1,9 @@
 # Change log
 
+## 17 December 2026 · Assembly and clearance
+
+Added [Study 05](studies/05-assembly.md), a 15-gene comparison across three series, and logged the published LAMP2A protection hypothesis as H031.
+
 ## 15 December 2026 · SmD1
 
 Added [human spinal and regional RNA comparisons, donor-level protein coverage and H029–H030](studies/04-smd1.md). Kept the published model result separate from the unconfirmed human mechanism.

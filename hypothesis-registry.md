@@ -47,6 +47,7 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H028](#h028) | 2026-12-15 | Resistance after CHMP7 accumulation | Active | Low |
 | [H029](#h029) | 2026-12-15 | Higher SmD1 transcript in spared neurons | Weakened | Low |
 | [H030](#h030) | 2026-12-15 | Assembly failure before SmD1 depletion | Active | Low |
+| [H031](#h031) | 2026-12-17 | Preserved lysosomal clearance in Onuf’s neurons | Active | Low |
 
 ## Decision history
 
@@ -63,6 +64,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-15 | H026 | [RNA comparison](studies/03-pore.md) found the POM121 and SUN1 direction also in unpaired controls. Active and low confidence retained. Prioritize localization over abundance. |
 | 2026-12-15 | H024, H026–H028 | [128-line reanalysis](studies/03-line-analysis.md) supports the model association in the original cohort. Retained H026 at low confidence. Added the published SmD1 finding separately from the regional prediction. |
 | 2026-12-15 | H027, H029–H030 | [Human SmD1 review](studies/04-smd1.md) found inconsistent regional RNA direction. Kept H027 restricted to models, weakened H029 and opened H030 as an alternative. |
+| 2026-12-17 | H030–H031 | [Study 05](studies/05-assembly.md) found mixed assembly RNA patterns. Kept H030 at low confidence and added the published clearance hypothesis. |
 
 ## Entries
 
@@ -395,6 +397,17 @@ In a subset of sporadic ALS neurons, impaired assembly of RNA-splicing particles
 - **Counterevidence or limit.** [Human tissue results](studies/04-smd1.md) lack paired assembly and protein data. Detection is incomplete.
 - **What would change the assessment.** Preserved assembly through reproducible SmD1 loss in comparable models would weaken the proposed sequence.
 - **Next check.** Seek longitudinal observations separating RNA abundance, protein levels, assembly and CHMP7 localization.
+
+### H031
+
+**Preserved lysosomal clearance in Onuf’s neurons** · Proposed 2026-12-17 · Published hypothesis · Active · Low confidence
+
+Preserved chaperone-mediated autophagy contributes to the relative resistance of Onuf’s nucleus motor neurons in sporadic ALS.
+
+- **Evidence.** [Garrigos et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13014841/) reported strong LAMP2A staining and predominantly nuclear TDP-43 in these neurons.
+- **Counterevidence or limit.** Staining cannot establish clearance rates or timing. Better health could explain both observations. [Study 05](studies/05-assembly.md) lacks isoform-specific RNA in affected sacral neurons.
+- **What would change the assessment.** Comparable clearance rates before injury in vulnerable and spared neurons despite divergent survival would weaken the hypothesis.
+- **Next check.** Look for independent within-donor comparisons of LAMP2A and TDP-43 in sacral neurons matched for visible injury.
 
 ## Update rules
 

@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[Assembly and protein clearance](studies/05-assembly.md) · Spared sacral neurons retained a lysosomal protein alongside nuclear TDP-43. Whether that helps them survive remains open.
+
 [SmD1 in human motor neurons](studies/04-smd1.md) · Only one of three matched ALS cases showed higher SNRPD1 RNA in relatively spared neurons. The role of functional SmD1 protein remains unresolved.
 
 [New analysis of 128 sporadic ALS cell lines](studies/03-line-analysis.md) · Higher nuclear CHMP7 early in culture tracked with fewer POM121 spots later. The study cannot establish what starts ALS in people.
