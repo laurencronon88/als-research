@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[Clearance and TDP-43 timing](studies/06-clearance.md) · LAMP2 was lower with mild inclusions in three ALS donors. Cells without visible inclusions can already have impaired RNA processing, so the sequence remains open.
+
 [Assembly and protein clearance](studies/05-assembly.md) · Spared sacral neurons retained a lysosomal protein alongside nuclear TDP-43. Whether that helps them survive remains open.
 
 [SmD1 in human motor neurons](studies/04-smd1.md) · Only one of three matched ALS cases showed higher SNRPD1 RNA in relatively spared neurons. The role of functional SmD1 protein remains unresolved.
