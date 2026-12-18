@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## Why are some motor neurons relatively spared?
 
+[Sensitivity checks and partial resistance](studies/07-timing.md) · One cell can reverse the LAMP2 comparison in two donors. Some relatively spared neurons still develop inclusions.
+
 [Clearance and TDP-43 timing](studies/06-clearance.md) · LAMP2 was lower with mild inclusions in three ALS donors. Cells without visible inclusions can already have impaired RNA processing, so the sequence remains open.
 
 [Assembly and protein clearance](studies/05-assembly.md) · Spared sacral neurons retained a lysosomal protein alongside nuclear TDP-43. Whether that helps them survive remains open.

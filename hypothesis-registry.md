@@ -48,6 +48,7 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H029](#h029) | 2026-12-15 | Higher SmD1 transcript in spared neurons | Weakened | Low |
 | [H030](#h030) | 2026-12-15 | Assembly failure before SmD1 depletion | Active | Low |
 | [H031](#h031) | 2026-12-17 | Preserved lysosomal clearance in Onuf’s neurons | Active | Low |
+| [H032](#h032) | 2026-12-18 | Preserved splicing despite inclusions | Active | Low |
 
 ## Decision history
 
@@ -66,6 +67,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-15 | H027, H029–H030 | [Human SmD1 review](studies/04-smd1.md) found inconsistent regional RNA direction. Kept H027 restricted to models, weakened H029 and opened H030 as an alternative. |
 | 2026-12-17 | H030–H031 | [Study 05](studies/05-assembly.md) found mixed assembly RNA patterns. Kept H030 at low confidence and added the published clearance hypothesis. |
 | 2026-12-17 | H031 | [Study 06](studies/06-clearance.md) found lower median LAMP2 with mild inclusions but no direct measure of CMA timing. Retained Active, Low. |
+| 2026-12-18 | H024, H031, H032 | [Study 07](studies/07-timing.md) retained H024 at Moderate within models and H031 at Low. Reduced weight on the fragile LAMP2 contrast. Added H032 to separate retention of function from avoidance of inclusions. |
 
 ## Entries
 
@@ -409,6 +411,17 @@ Preserved chaperone-mediated autophagy contributes to the relative resistance of
 - **Counterevidence or limit.** Staining cannot establish clearance rates or timing. Better health could explain both observations. [Study 05](studies/05-assembly.md) lacks isoform-specific RNA in affected sacral neurons.
 - **What would change the assessment.** Comparable clearance rates before injury in vulnerable and spared neurons despite divergent survival would weaken the hypothesis.
 - **Next check.** Look for independent within-donor comparisons of LAMP2A and TDP-43 in sacral neurons matched for visible injury. [Study 06](studies/06-clearance.md) also prioritizes paired clearance and splicing over staging by visible inclusions alone.
+
+### H032
+
+**Preserved splicing despite inclusions** · Proposed 2026-12-18 · Project inference · Active · Low confidence
+
+At comparable phosphorylated TDP-43 inclusion burden in sporadic ALS, surviving Onuf’s motor neurons retain more TDP-43-dependent RNA processing than neighboring vulnerable sacral motor neurons.
+
+- **Evidence.** [Human autopsy series](studies/07-timing.md) show that relative preservation can coexist with inclusions. Evidence for preserved splicing is indirect.
+- **Counterevidence or limit.** Early structural changes and substantial late loss occur. Surviving neurons may already have impaired RNA processing.
+- **What would change the assessment.** Equally severe or worse splicing errors at similar inclusion burden after accounting for baseline subtype differences would weaken H032.
+- **Next check.** Seek within-donor inclusion counts, nuclear TDP-43 and cryptic RNA measurements in both populations with adequate overlap.
 
 ## Update rules
 

@@ -1,5 +1,9 @@
 # Change log
 
+## 18 December 2026 · Independent challenges
+
+Added [Study 07](studies/07-timing.md), two sensitivity checks and H032 on RNA processing in relatively spared neurons.
+
 ## 17 December 2026 · Clearance timing
 
 Added [Study 06](studies/06-clearance.md) with 100-cell protein summaries, sensitivity checks and competing timing predictions.
