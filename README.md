@@ -4,6 +4,10 @@
 
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
+## What can recover after TDP-43 dysfunction begins?
+
+[Study 08](studies/08-recovery.md) · In five sporadic ALS cell lines, nuclear import and several RNA measurements approached control values even with persistent nuclear CHMP7 accumulation. The next question is whether neurons function longer and survive.
+
 ## Why are some motor neurons relatively spared?
 
 [Sensitivity checks and partial resistance](studies/07-timing.md) · One cell can reverse the LAMP2 comparison in two donors. Some relatively spared neurons still develop inclusions.
