@@ -1,0 +1,7 @@
+donor,move,scenarios,positive,min_percent,max_percent
+ALS #1,NON to MLD,8,4,-22.987,10.536
+ALS #1,MLD to NON,5,3,-22.987,10.536
+ALS #3,NON to MLD,6,0,-51.268,-35.249
+ALS #3,MLD to NON,6,0,-43.443,-35.249
+ALS #4,NON to MLD,0,0,NA,NA
+ALS #4,MLD to NON,17,8,-33.055,55.223

@@ -2,6 +2,8 @@
 
 17 December 2026 · [Code](06-clearance.py) · [Donor summaries](06-clearance.csv) · [Study 05](05-assembly.md)
 
+**Sensitivity update, 18 December.** [Study 07](07-timing.md) found that reclassifying one cell can reverse the LAMP2 comparison in two of three donors.
+
 **Timing remains unresolved.** The earliest visible inclusions already occur in neurons that may have lost TDP-43 function. A comparison against cells without visible inclusions cannot reliably identify the first molecular change.
 
 ## What was measured in sporadic ALS?
