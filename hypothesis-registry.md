@@ -2,7 +2,7 @@
 
 Created 15 December 2026. The [research roadmap](roadmap.md) sets priorities. This register tracks what could change our minds.
 
-**Current focus** · [H024](#h024) and [H025](#h025) summarize published cell model findings. [H026](#h026) asks whether the same pathway helps explain natural resistance. [H020](#h020) through [H023](#h023) keep alternative explanations for microRNA timing open.
+**Current focus** · [H025](#h025) covers molecular recovery in culture. [H033](#h033) asks whether it translates to sustained function and survival. [H032](#h032) asks whether naturally spared neurons preserve RNA processing despite inclusions.
 
 ## How to read the entries
 
@@ -49,6 +49,7 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H030](#h030) | 2026-12-15 | Assembly failure before SmD1 depletion | Active | Low |
 | [H031](#h031) | 2026-12-17 | Preserved lysosomal clearance in Onuf’s neurons | Active | Low |
 | [H032](#h032) | 2026-12-18 | Preserved splicing despite inclusions | Active | Low |
+| [H033](#h033) | 2026-12-18 | Sustained neuronal benefit after pore repair | Active | Low |
 
 ## Decision history
 
@@ -68,6 +69,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-17 | H030–H031 | [Study 05](studies/05-assembly.md) found mixed assembly RNA patterns. Kept H030 at low confidence and added the published clearance hypothesis. |
 | 2026-12-17 | H031 | [Study 06](studies/06-clearance.md) found lower median LAMP2 with mild inclusions but no direct measure of CMA timing. Retained Active, Low. |
 | 2026-12-18 | H024, H031, H032 | [Study 07](studies/07-timing.md) retained H024 at Moderate within models and H031 at Low. Reduced weight on the fragile LAMP2 contrast. Added H032 to separate retention of function from avoidance of inclusions. |
+| 2026-12-18 | H025, H032, H033 | [Study 08](studies/08-recovery.md) retained H025 at Moderate in cultured neurons. H032 remains untested at Low. Opened H033 at Low because late function and survival require independent evidence. |
 
 ## Entries
 
@@ -341,7 +343,7 @@ In studied ALS donor-derived neuron models, nuclear CHMP7 accumulation and pore 
 
 Repairing pore injury can improve selected TDP-43-dependent RNA readouts in cultured sporadic ALS neurons.
 
-- **Evidence.** [Donor-derived neuron study](https://www.nature.com/articles/s41467-025-62482-7) reports partial molecular recovery.
+- **Evidence.** [Donor-derived neuron study](https://www.nature.com/articles/s41467-025-62482-7) reports partial molecular recovery. [Study 08](studies/08-recovery.md) checks the consistency across five sporadic lines.
 - **Counterevidence or limit.** These readouts do not establish restored motor function, survival or benefit in patients.
 - **What would change the assessment.** Independent matched studies showing no reproducible improvement on the same endpoints would weaken the result.
 - **Next check.** Check independent donor cohorts and distinguish molecular, functional and survival outcomes.
@@ -422,6 +424,17 @@ At comparable phosphorylated TDP-43 inclusion burden in sporadic ALS, surviving 
 - **Counterevidence or limit.** Early structural changes and substantial late loss occur. Surviving neurons may already have impaired RNA processing.
 - **What would change the assessment.** Equally severe or worse splicing errors at similar inclusion burden after accounting for baseline subtype differences would weaken H032.
 - **Next check.** Seek within-donor inclusion counts, nuclear TDP-43 and cryptic RNA measurements in both populations with adequate overlap.
+
+### H033
+
+**Sustained neuronal benefit after pore repair** · Proposed 2026-12-18 · Project inference · Active · Low confidence
+
+In sporadic ALS donor models with established nuclear import and RNA defects, restoring pore function after onset improves later neuronal activity and survival under baseline conditions.
+
+- **Evidence.** [Study 08](studies/08-recovery.md) supports molecular recovery. A different intervention improved tolerance to experimentally induced stress.
+- **Counterevidence or limit.** The five-line comparison did not establish long-term function or survival. Persistent nuclear CHMP7 may permit renewed injury.
+- **What would change the assessment.** Repeated molecular recovery without later functional or survival benefit in models showing measurable decline would weaken this hypothesis.
+- **Next check.** Seek independent donor-level follow-up with pre-existing dysfunction, comparable starting populations and direct functional and survival outcomes.
 
 ## Update rules
 

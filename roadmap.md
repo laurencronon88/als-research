@@ -2,7 +2,11 @@
 
 Use the [hypothesis registry](hypothesis-registry.md) to track which predictions each analysis tests.
 
-## Current priority · Spared motor neurons
+## Current priority · Does molecular recovery preserve function?
+
+[Study 08](studies/08-recovery.md) · Prioritize independent evidence of sustained neuronal function and survival after measurable RNA impairment. Keep the initiating cause open. Pore repair could be useful even if different triggers converge on impaired nuclear transport.
+
+## Spared motor neurons
 
 [Study 07](studies/07-timing.md) · Look for donor-matched nuclear TDP-43, inclusion burden and cryptic RNA in vulnerable and relatively spared neurons. Distinguish avoidance of pathology from preserved function after pathology appears.
 

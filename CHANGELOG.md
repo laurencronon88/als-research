@@ -1,5 +1,9 @@
 # Change log
 
+## 18 December 2026 · Molecular recovery
+
+Added [Study 08](studies/08-recovery.md) with 20 RNA panels and two imaging measures. Separated short-term molecular recovery from the H033 prediction about sustained function.
+
 ## 18 December 2026 · Independent challenges
 
 Added [Study 07](studies/07-timing.md), two sensitivity checks and H032 on RNA processing in relatively spared neurons.
