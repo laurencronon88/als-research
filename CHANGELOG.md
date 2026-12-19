@@ -1,5 +1,9 @@
 # Change log
 
+## 18 December 2026 · Survival evidence
+
+Added [Study 09](studies/09-survival.md) comparing 18 molecular endpoints with a separate sporadic ALS survival model. H033 remains open.
+
 ## 18 December 2026 · Molecular recovery
 
 Added [Study 08](studies/08-recovery.md) with 20 RNA panels and two imaging measures. Separated short-term molecular recovery from the H033 prediction about sustained function.

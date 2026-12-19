@@ -70,6 +70,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-17 | H031 | [Study 06](studies/06-clearance.md) found lower median LAMP2 with mild inclusions but no direct measure of CMA timing. Retained Active, Low. |
 | 2026-12-18 | H024, H031, H032 | [Study 07](studies/07-timing.md) retained H024 at Moderate within models and H031 at Low. Reduced weight on the fragile LAMP2 contrast. Added H032 to separate retention of function from avoidance of inclusions. |
 | 2026-12-18 | H025, H032, H033 | [Study 08](studies/08-recovery.md) retained H025 at Moderate in cultured neurons. H032 remains untested at Low. Opened H033 at Low because late function and survival require independent evidence. |
+| 2026-12-18 | H033 | [Study 09](studies/09-survival.md) distinguished stress protection from survival during spontaneous decline. Retained Active, Low. |
 
 ## Entries
 
@@ -432,7 +433,7 @@ At comparable phosphorylated TDP-43 inclusion burden in sporadic ALS, surviving 
 In sporadic ALS donor models with established nuclear import and RNA defects, restoring pore function after onset improves later neuronal activity and survival under baseline conditions.
 
 - **Evidence.** [Study 08](studies/08-recovery.md) supports molecular recovery. A different intervention improved tolerance to experimentally induced stress.
-- **Counterevidence or limit.** The five-line comparison did not establish long-term function or survival. Persistent nuclear CHMP7 may permit renewed injury.
+- **Counterevidence or limit.** The five-line comparison did not establish long-term function or survival. Persistent nuclear CHMP7 may permit renewed injury. [Study 09](studies/09-survival.md) found no matched survival test in the reviewed comparisons.
 - **What would change the assessment.** Repeated molecular recovery without later functional or survival benefit in models showing measurable decline would weaken this hypothesis.
 - **Next check.** Seek independent donor-level follow-up with pre-existing dysfunction, comparable starting populations and direct functional and survival outcomes.
 
