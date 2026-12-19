@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Current priority · Check the exceptions
 
+[Study 11](studies/11-transport.md) · Check whether TDP-43 localization still differs when pore loss and Ran changes are closely matched. Verify line-level coverage before extrapolating treatment responses.
+
 [Study 10](studies/10-exceptions.md) · Seek independent data on repeated RNA changes without detectable CHMP7 accumulation. Check assay coverage and batch.
 
 ## Follow-up · Does molecular recovery preserve function?

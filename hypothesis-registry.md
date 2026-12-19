@@ -72,6 +72,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-18 | H025, H032, H033 | [Study 08](studies/08-recovery.md) retained H025 at Moderate in cultured neurons. H032 remains untested at Low. Opened H033 at Low because late function and survival require independent evidence. |
 | 2026-12-18 | H033 | [Study 09](studies/09-survival.md) distinguished stress protection from survival during spontaneous decline. Retained Active, Low. |
 | 2026-12-18 | H024 | [Study 10](studies/10-exceptions.md) identified exceptions to an obligatory CHMP7 rise. Retained moderate confidence in the narrower claim that this sequence can occur. |
+| 2026-12-19 | H024, H025 | [Study 11](studies/11-transport.md) found divergent TDP-43 changes despite similar median pore declines. No exact match for the 30 lines without high CHMP7 in Supplemental Figure 17. Retain model-specific claims at Moderate. |
 
 ## Entries
 
