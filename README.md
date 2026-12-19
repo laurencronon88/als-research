@@ -8,7 +8,7 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 [![Sporadic ALS working model showing nuclear pore injury, TDP-43 dysfunction, possible feedback and natural resistance](tdp43-flowchart.svg)](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg)
 
-[Open full-size flowchart](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg) · [Natural resistance](studies/07-timing.md) · [Molecular recovery](studies/08-recovery.md) · [Survival evidence](studies/09-survival.md)
+[Open illustrated flowchart](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg) · [Light version](tdp43-simple.svg) · [Natural resistance](studies/07-timing.md) · [Molecular recovery](studies/08-recovery.md) · [Survival evidence](studies/09-survival.md)
 
 ## What can recover after TDP-43 dysfunction begins?
 
