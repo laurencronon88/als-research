@@ -71,6 +71,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-18 | H024, H031, H032 | [Study 07](studies/07-timing.md) retained H024 at Moderate within models and H031 at Low. Reduced weight on the fragile LAMP2 contrast. Added H032 to separate retention of function from avoidance of inclusions. |
 | 2026-12-18 | H025, H032, H033 | [Study 08](studies/08-recovery.md) retained H025 at Moderate in cultured neurons. H032 remains untested at Low. Opened H033 at Low because late function and survival require independent evidence. |
 | 2026-12-18 | H033 | [Study 09](studies/09-survival.md) distinguished stress protection from survival during spontaneous decline. Retained Active, Low. |
+| 2026-12-18 | H024 | [Study 10](studies/10-exceptions.md) identified exceptions to an obligatory CHMP7 rise. Retained moderate confidence in the narrower claim that this sequence can occur. |
 
 ## Entries
 

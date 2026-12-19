@@ -4,6 +4,16 @@
 
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
+[Download the research workbook](https://raw.githubusercontent.com/laurencronon88/als-research/main/ALS-Research.xlsx) · [Study 10 · Exceptions to the CHMP7 sequence](studies/10-exceptions.md)
+
+## Inside a motor neuron
+
+[![Conceptual close-up of a nuclear pore with RNA and proteins](inside-the-pore.png)](inside-the-pore.png)
+
+AI-generated scientific illustration. The cyan strand represents RNA and the large ring represents a nuclear pore. Colors, scale and molecular arrangements are illustrative. [See the cell cutaway](cell-cutaway.png).
+
+The initiating trigger in people with sporadic ALS is unknown. Cell models implicate [RNA processing defects](https://pubmed.ncbi.nlm.nih.gov/39486415/) and [altered entry of CHMP7 into the nucleus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10766250/). [Protein clearance](studies/06-clearance.md) could also play a role. The numbered labels on the cutaway indicate alternatives.
+
 ## How TDP-43 may lose function
 
 [![Sporadic ALS working model showing nuclear pore injury, TDP-43 dysfunction, possible feedback and natural resistance](tdp43-flowchart.svg)](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg)

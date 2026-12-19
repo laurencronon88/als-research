@@ -2,7 +2,11 @@
 
 Use the [hypothesis registry](hypothesis-registry.md) to track which predictions each analysis tests.
 
-## Current priority · Does molecular recovery preserve function?
+## Current priority · Check the exceptions
+
+[Study 10](studies/10-exceptions.md) · Seek independent data on repeated RNA changes without detectable CHMP7 accumulation. Check assay coverage and batch.
+
+## Follow-up · Does molecular recovery preserve function?
 
 [Study 09](studies/09-survival.md) · Prioritize matched donor-level transport and survival data. Check exact splice junctions and whether cell loss preceded RNA sampling before comparing models.
 
