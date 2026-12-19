@@ -1,5 +1,9 @@
 # Change log
 
+## 18 December 2026 · Exceptions and research workbook
+
+Added [Study 10](studies/10-exceptions.md), two conceptual illustrations and the consolidated workbook covering studies 01–10.
+
 ## 18 December 2026 · Survival evidence
 
 Added [Study 09](studies/09-survival.md) comparing 18 molecular endpoints with a separate sporadic ALS survival model. H033 remains open.
