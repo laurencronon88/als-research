@@ -4,6 +4,12 @@
 
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
+## How TDP-43 may lose function
+
+[![Sporadic ALS working model showing nuclear pore injury, TDP-43 dysfunction, possible feedback and natural resistance](tdp43-flowchart.svg)](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg)
+
+[Open full-size flowchart](https://raw.githubusercontent.com/laurencronon88/als-research/main/tdp43-flowchart.svg) · [Natural resistance](studies/07-timing.md) · [Molecular recovery](studies/08-recovery.md) · [Survival evidence](studies/09-survival.md)
+
 ## What can recover after TDP-43 dysfunction begins?
 
 [Study 09](studies/09-survival.md) · Evidence for longer survival after pore repair remains indirect. A separate sporadic ALS model showed motor neuron loss without a detectable group shift in TDP-43 localization.
