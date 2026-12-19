@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1320" viewBox="0 0 1080 1320" role="img" aria-labelledby="title desc">
+<title id="title">Sporadic ALS — one possible route to TDP-43 dysfunction</title>
+<desc id="desc">Unknown triggers may disrupt cell maintenance and damage nuclear pores. In cell models, pore injury can disrupt nuclear transport and TDP-43 function, leading to RNA errors. Links to cell loss, feedback and natural resistance remain open.</desc>
+<rect width="1080" height="1320" rx="24" fill="#F6F5F0"/>
+<g font-family="Arial, Liberation Sans, sans-serif" fill="#152D3D">
+<text x="60" y="65" font-size="18" font-weight="700" fill="#006E63" letter-spacing="2">SPORADIC ALS    /    WORKING MODEL</text>
+<text x="830" y="65" font-size="18" font-weight="700" fill="#47606B" letter-spacing="1">18 DEC 2026</text>
+<text x="58" y="141" font-size="60" font-weight="700" fill="#152D3D" letter-spacing="-2">How TDP-43 may lose function</text>
+<text x="60" y="190" font-size="26" font-weight="400" fill="#47606B" letter-spacing="0">One proposed pathway. The initiating event in people remains unknown.</text>
+<path d="M60 242h50" fill="none" stroke="#006E63" stroke-width="3" />
+<text x="124" y="249" font-size="21" font-weight="600" fill="#006E63" letter-spacing="0">Supported in cell models</text>
+<path d="M454 242h50" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="518" y="249" font-size="21" font-weight="600" fill="#A74828" letter-spacing="0">Proposed connection</text>
+<rect x="60" y="297" width="576" height="100" rx="14" fill="#FFFFFF" stroke="#D5DAD7" stroke-width="2"/>
+<text x="83" y="339" font-size="19" font-weight="700" fill="#A74828" letter-spacing="1">01</text>
+<text x="130" y="339" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">Possible triggers</text>
+<text x="83" y="374" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">Different causes may converge.</text>
+<path d="M348 398v22" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#A74828" transform="translate(348 427) rotate(0)"/>
+<rect x="60" y="430" width="576" height="100" rx="14" fill="#FFFFFF" stroke="#D5DAD7" stroke-width="2"/>
+<text x="83" y="472" font-size="19" font-weight="700" fill="#A74828" letter-spacing="1">02</text>
+<text x="130" y="472" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">Cell maintenance falters</text>
+<text x="83" y="507" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">RNA assembly or protein clearance may fail.</text>
+<path d="M348 531v22" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#A74828" transform="translate(348 560) rotate(0)"/>
+<rect x="60" y="563" width="576" height="100" rx="14" fill="#E3F1EB" stroke="#A9CFC2" stroke-width="2"/>
+<text x="83" y="605" font-size="19" font-weight="700" fill="#006E63" letter-spacing="1">03</text>
+<text x="130" y="605" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">Nuclear pores are damaged</text>
+<text x="83" y="640" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">Pores regulate traffic into the nucleus.</text>
+<path d="M348 664v22" fill="none" stroke="#006E63" stroke-width="3" />
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#006E63" transform="translate(348 693) rotate(0)"/>
+<rect x="60" y="696" width="576" height="100" rx="14" fill="#E3F1EB" stroke="#A9CFC2" stroke-width="2"/>
+<text x="83" y="738" font-size="19" font-weight="700" fill="#006E63" letter-spacing="1">04</text>
+<text x="130" y="738" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">Nuclear transport falters</text>
+<text x="83" y="773" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">Proteins may have trouble entering the nucleus.</text>
+<path d="M348 797v22" fill="none" stroke="#006E63" stroke-width="3" />
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#006E63" transform="translate(348 826) rotate(0)"/>
+<rect x="60" y="829" width="576" height="100" rx="14" fill="#152D3D" stroke="#152D3D" stroke-width="2"/>
+<text x="83" y="871" font-size="19" font-weight="700" fill="#89DCC6" letter-spacing="1">05</text>
+<text x="130" y="871" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.6">TDP-43 loses function</text>
+<text x="83" y="906" font-size="22" font-weight="400" fill="#DCEAEF" letter-spacing="-0.35">It can no longer reliably guide RNA processing.</text>
+<path d="M348 930v22" fill="none" stroke="#006E63" stroke-width="3" />
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#006E63" transform="translate(348 959) rotate(0)"/>
+<rect x="60" y="962" width="576" height="100" rx="14" fill="#E3F1EB" stroke="#A9CFC2" stroke-width="2"/>
+<text x="83" y="1004" font-size="19" font-weight="700" fill="#006E63" letter-spacing="1">06</text>
+<text x="130" y="1004" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">RNA errors accumulate</text>
+<text x="83" y="1039" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">Cells can make faulty messages for proteins.</text>
+<path d="M348 1063v22" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#A74828" transform="translate(348 1092) rotate(0)"/>
+<rect x="60" y="1095" width="576" height="100" rx="14" fill="#FFFFFF" stroke="#D5DAD7" stroke-width="2"/>
+<text x="83" y="1137" font-size="19" font-weight="700" fill="#A74828" letter-spacing="1">07</text>
+<text x="130" y="1137" font-size="28" font-weight="700" fill="#152D3D" letter-spacing="-0.6">Motor neurons may degenerate</text>
+<text x="83" y="1172" font-size="22" font-weight="400" fill="#47606B" letter-spacing="-0.35">The steps leading to cell death remain unclear.</text>
+<rect x="696" y="297" width="328" height="205" rx="14" fill="#F8E7DB" stroke="none" stroke-width="2"/>
+<text x="718" y="334" font-size="18" font-weight="700" fill="#A74828" letter-spacing="1.3">POSSIBLE FEEDBACK</text>
+<text x="718" y="373" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">Could RNA errors make</text>
+<text x="718" y="402" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">cell maintenance harder</text>
+<text x="718" y="431" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">and reinforce the cycle?</text>
+<path d="M60 1012H30V480H51" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M-7 -10 L0 2 L7 -10Z" fill="#A74828" transform="translate(58 480) rotate(-90)"/>
+<path d="M696 480h-51" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="640" cy="480" r="6" fill="#A74828"/>
+<rect x="696" y="563" width="328" height="216" rx="14" fill="#D8ECE5" stroke="none" stroke-width="2"/>
+<text x="718" y="600" font-size="18" font-weight="700" fill="#006E63" letter-spacing="1.3">REPAIR IN CULTURE</text>
+<text x="718" y="639" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">Restoring POM121 improved</text>
+<text x="718" y="668" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">nuclear import and several</text>
+<text x="718" y="697" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">RNA measures in five cell</text>
+<text x="718" y="726" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">lines. A survival benefit</text>
+<text x="718" y="755" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">remains unproven.</text>
+<path d="M696 613h-51" fill="none" stroke="#006E63" stroke-width="3" />
+<circle cx="640" cy="613" r="6" fill="#006E63"/>
+<rect x="696" y="829" width="328" height="205" rx="14" fill="#F8E7DB" stroke="none" stroke-width="2"/>
+<text x="718" y="866" font-size="18" font-weight="700" fill="#A74828" letter-spacing="1.3">NATURAL RESISTANCE</text>
+<text x="718" y="905" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">Can some neurons keep</text>
+<text x="718" y="934" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">processing RNA despite</text>
+<text x="718" y="963" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">TDP-43 deposits? Their</text>
+<text x="718" y="992" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">survival alone cannot</text>
+<text x="718" y="1021" font-size="21" font-weight="400" fill="#152D3D" letter-spacing="-0.25">answer that question.</text>
+<path d="M696 879h-51" fill="none" stroke="#A74828" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="640" cy="879" r="6" fill="#A74828"/>
+<path d="M60 1232H1024" fill="none" stroke="#CCD6D6" stroke-width="3" />
+<text x="60" y="1280" font-size="17" font-weight="700" fill="#47606B" letter-spacing="1.3">ALS RESEARCH    /    STUDIES 07–09</text>
+<text x="697" y="1280" font-size="21" font-weight="600" fill="#152D3D" letter-spacing="0">Research model • Version 1</text>
+</g></svg>
