@@ -6,6 +6,8 @@ Lauren Cronon started this project after losing her father to ALS. It asks why m
 
 ## What can recover after TDP-43 dysfunction begins?
 
+[Study 09](studies/09-survival.md) · Evidence for longer survival after pore repair remains indirect. A separate sporadic ALS model showed motor neuron loss without a detectable group shift in TDP-43 localization.
+
 [Study 08](studies/08-recovery.md) · In five sporadic ALS cell lines, nuclear import and several RNA measurements approached control values even with persistent nuclear CHMP7 accumulation. The next question is whether neurons function longer and survive.
 
 ## Why are some motor neurons relatively spared?

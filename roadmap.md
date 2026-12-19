@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Current priority · Does molecular recovery preserve function?
 
+[Study 09](studies/09-survival.md) · Prioritize matched donor-level transport and survival data. Check exact splice junctions and whether cell loss preceded RNA sampling before comparing models.
+
 [Study 08](studies/08-recovery.md) · Prioritize independent evidence of sustained neuronal function and survival after measurable RNA impairment. Keep the initiating cause open. Pore repair could be useful even if different triggers converge on impaired nuclear transport.
 
 ## Spared motor neurons
