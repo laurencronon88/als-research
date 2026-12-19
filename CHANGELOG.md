@@ -1,5 +1,9 @@
 # Change log
 
+## 19 December 2026 · Transport and treatment coverage
+
+Added [Study 11](studies/11-transport.md) and refreshed the research workbook. The available CHMP7 treatment table did not cover the 30 sporadic lines without a measured rise above control maxima.
+
 ## 18 December 2026 · Exceptions and research workbook
 
 Added [Study 10](studies/10-exceptions.md), two conceptual illustrations and the consolidated workbook covering studies 01–10.
