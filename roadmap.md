@@ -2,6 +2,10 @@
 
 Use the [hypothesis registry](hypothesis-registry.md) to track which predictions each analysis tests.
 
+## Environmental exposures
+
+[Study 12](studies/12-pesticides.md) · Prioritize pre-symptom records for specific chemicals. Keep incidence, progression and treatment response separate. Check for measured exposure before attributing a transport defect to a pesticide.
+
 ## Current priority · Check the exceptions
 
 [Study 11](studies/11-transport.md) · Check whether TDP-43 localization still differs when pore loss and Ran changes are closely matched. Verify line-level coverage before extrapolating treatment responses.
