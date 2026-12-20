@@ -4,7 +4,7 @@
 
 Lauren Cronon started this project after losing her father to ALS. It asks why motor neurons fail and why some retain function longer. Here, sporadic means no reported family history. Genetic factors can still matter.
 
-[Download the research workbook](https://raw.githubusercontent.com/laurencronon88/als-research/main/ALS-Research.xlsx) · [Study 12 · Pesticides and ALS](studies/12-pesticides.md) · [Study 11 · TDP-43 localization and treatment coverage](studies/11-transport.md) · [Study 10 · Exceptions to the CHMP7 sequence](studies/10-exceptions.md)
+[Download the research workbook](https://raw.githubusercontent.com/laurencronon88/als-research/main/ALS-Research.xlsx) · [Study 13 · Persistence and recovery](studies/13-persistence.md) · [Study 12 · Pesticides and ALS](studies/12-pesticides.md) · [Study 11 · TDP-43 localization and treatment coverage](studies/11-transport.md) · [Study 10 · Exceptions to the CHMP7 sequence](studies/10-exceptions.md)
 
 ## Inside a motor neuron
 

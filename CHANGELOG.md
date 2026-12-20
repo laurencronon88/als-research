@@ -1,5 +1,9 @@
 # Change log
 
+## 19 December 2026 · Persistence and recovery
+
+Added [Study 13](studies/13-persistence.md), H038 and an RNA sensitivity analysis. Refreshed the workbook, including the revised H034 and H035 assessments.
+
 ## 19 December 2026 · Full-text check of H034 and H035
 
 Read both papers in full. Cofilin phosphorylation followed TDP-43 pathology in the mouse model, so [H034](hypothesis-registry.md#h034) now reads as a possible loop component and supports [H004](hypothesis-registry.md#h004). The dynein mice had TDP-43 puncta without significant motor neuron loss, which limits [H035](hypothesis-registry.md#h035). Confidence unchanged.

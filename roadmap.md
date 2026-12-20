@@ -4,6 +4,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 ## Environmental exposures
 
+[Study 13](studies/13-persistence.md) · Distinguish delayed recovery from progressive injury after chemical clearance. Confirm the specific RNA defect before extrapolating synaptic rescue.
+
 [Study 12](studies/12-pesticides.md) · Prioritize pre-symptom records for specific chemicals. Keep incidence, progression and treatment response separate. Check for measured exposure before attributing a transport defect to a pesticide.
 
 ## Current priority · Check the exceptions
