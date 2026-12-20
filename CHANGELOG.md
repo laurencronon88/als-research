@@ -1,5 +1,9 @@
 # Change log
 
+## 19 December 2026 · Routes outside the pore sequence
+
+Added [H034–H036](hypothesis-registry.md#h034) for published actin and dynein model findings and a test of whether lines without a measured CHMP7 rise follow a different route. Added a serum TDP-43 activity test to the [blood test notes](Where%20ALS%20blood%20tests%20stand.md). The two model entries rely on abstracts. No existing assessment changed.
+
 ## 19 December 2026 · Transport and treatment coverage
 
 Added [Study 11](studies/11-transport.md) and refreshed the research workbook. The available CHMP7 treatment table did not cover the 30 sporadic lines without a measured rise above control maxima.
