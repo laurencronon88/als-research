@@ -8,6 +8,8 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 [Study 10](studies/10-exceptions.md) · Seek independent data on repeated RNA changes without detectable CHMP7 accumulation. Check assay coverage and batch.
 
+[H036](hypothesis-registry.md#h036) · Check whether the Study 10 exceptions have actin, cofilin or axonal transport measurements. Read the full papers behind [H034](hypothesis-registry.md#h034) and [H035](hypothesis-registry.md#h035) before giving them weight.
+
 ## Follow-up · Does molecular recovery preserve function?
 
 [Study 09](studies/09-survival.md) · Prioritize matched donor-level transport and survival data. Check exact splice junctions and whether cell loss preceded RNA sampling before comparing models.

@@ -50,6 +50,9 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H031](#h031) | 2026-12-17 | Preserved lysosomal clearance in Onuf’s neurons | Active | Low |
 | [H032](#h032) | 2026-12-18 | Preserved splicing despite inclusions | Active | Low |
 | [H033](#h033) | 2026-12-18 | Sustained neuronal benefit after pore repair | Active | Low |
+| [H034](#h034) | 2026-12-19 | Actin disruption before TDP-43 pathology | Active | Low |
+| [H035](#h035) | 2026-12-19 | Retrograde transport failure before TDP-43 pathology | Active | Low |
+| [H036](#h036) | 2026-12-19 | Several routes to one failure | Active | Low |
 
 ## Decision history
 
@@ -73,6 +76,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-18 | H033 | [Study 09](studies/09-survival.md) distinguished stress protection from survival during spontaneous decline. Retained Active, Low. |
 | 2026-12-18 | H024 | [Study 10](studies/10-exceptions.md) identified exceptions to an obligatory CHMP7 rise. Retained moderate confidence in the narrower claim that this sequence can occur. |
 | 2026-12-19 | H024, H025 | [Study 11](studies/11-transport.md) found divergent TDP-43 changes despite similar median pore declines. No exact match for the 30 lines without high CHMP7 in Supplemental Figure 17. Retain model-specific claims at Moderate. |
+| 2026-12-19 | H034–H036 | Logged two published model routes that do not start at the nuclear pore, [cofilin and actin](https://pubmed.ncbi.nlm.nih.gov/41804798/) and [dynein](https://doi.org/10.1016/j.bbadis.2024.167540). Both were assessed from abstracts. Opened H036 to test whether the [Study 10](studies/10-exceptions.md) exceptions reflect a different route or a sampling gap. No existing assessment changed. |
 
 ## Entries
 
@@ -438,6 +442,39 @@ In sporadic ALS donor models with established nuclear import and RNA defects, re
 - **Counterevidence or limit.** The five-line comparison did not establish long-term function or survival. Persistent nuclear CHMP7 may permit renewed injury. [Study 09](studies/09-survival.md) found no matched survival test in the reviewed comparisons.
 - **What would change the assessment.** Repeated molecular recovery without later functional or survival benefit in models showing measurable decline would weaken this hypothesis.
 - **Next check.** Seek independent donor-level follow-up with pre-existing dysfunction, comparable starting populations and direct functional and survival outcomes.
+
+### H034
+
+**Actin disruption before TDP-43 pathology** · Proposed 2026-12-19 · Published model result · Active · Low confidence
+
+In a motor neuron-like cell line, stabilizing filamentous actin can produce TDP-43 mislocalization, inclusions and recruitment into stress granules. Inactive, phosphorylated cofilin would shift actin in the same direction.
+
+- **Evidence.** [Jagaraj et al., Brain 2026](https://pubmed.ncbi.nlm.nih.gov/41804798/) reported more phosphorylated cofilin in spinal motor neurons from sporadic ALS donors than in controls, and more filamentous actin in tissue lysates. A cofilin peptide that cannot be phosphorylated reduced TDP-43 pathology and cell death in culture.
+- **Counterevidence or limit.** Assessed from the abstract. Donor numbers and family history were not checked. Postmortem tissue cannot establish order. The mouse and cell models were built by placing TDP-43 in the cytoplasm, so the cofilin change in those models followed TDP-43 mislocalization. A consequence or a feedback loop fits as well as a trigger. The causal test used a drug with broad effects on actin in a mouse hybrid cell line. One research group.
+- **What would change the assessment.** Cofilin phosphorylation appearing before loss of TDP-43 function in sporadic donor-derived neurons would support an upstream role. Normal cofilin and actin measures in lines that already show RNA errors would weaken it.
+- **Next check.** Read the [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13730557/) for donor counts, genetic testing and timing. Search for independent replication. Check whether any sporadic donor line dataset includes cofilin or actin measures.
+
+### H035
+
+**Retrograde transport failure before TDP-43 pathology** · Proposed 2026-12-19 · Published model result · Active · Low confidence
+
+In mice, severe dynein dysfunction restricted to cholinergic neurons can increase the number of neurons with TDP-43 puncta without an added TDP-43 transgene.
+
+- **Evidence.** [Simoes et al. 2025](https://doi.org/10.1016/j.bbadis.2024.167540) combined the Loa dynein mutation with loss of the second dynein heavy chain copy in cholinergic neurons. They reported more neurons with TDP-43 puncta and changes at nerve-muscle junctions. An [earlier study](https://pubmed.ncbi.nlm.nih.gov/37498094/) from the same group found TDP-43 aggregation when mutant dynein was combined with a human wildtype TDP-43 transgene.
+- **Counterevidence or limit.** Mouse evidence read from a partial abstract. Puncta do not establish loss of nuclear TDP-43 function, and the earlier study saw aggregation without mislocalization. TDP-43 RNA targets differ between mice and humans. The mice had reduced survival before weaning, so the model includes developmental effects. The earlier paper states that dynein mutations have not been identified in people with ALS, although mutations in its partner DCTN1 can cause ALS. A [follow-up](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0346246) with three male mice per genotype found no loss of the spinal interneuron types examined. One research group.
+- **What would change the assessment.** Slowed retrograde transport measured before TDP-43 dysfunction in sporadic donor-derived neurons would support relevance to people. Normal TDP-43-dependent RNA processing in these mice would limit the claim to visible puncta.
+- **Next check.** Read the full papers for cell counts, ages and any RNA processing measure. Look for axonal transport measurements in sporadic donor lines.
+
+### H036
+
+**Several routes to one failure** · Proposed 2026-12-19 · Project inference · Active · Low confidence
+
+Sporadic ALS donor lines reach TDP-43 dysfunction by more than one upstream route. Lines with repeated RNA changes and no measured CHMP7 rise should then differ in upstream measures from lines with a CHMP7 rise.
+
+- **Evidence.** [Study 10](studies/10-exceptions.md) counted twelve such lines. [H034](#h034) and [H035](#h035) describe model routes that do not start at the nuclear pore. [H001](#h001) already assumes interchangeable contributing events. Reviews in the field describe varied upstream triggers, so the general idea is established thinking.
+- **Counterevidence or limit.** Eleven of the twelve exceptions had low Ran. They may follow the same transport route with a CHMP7 change missed between sampling days. This project has not checked whether that cohort has actin, cofilin or axonal transport measures. Different triggers in different models cannot show that different people have different triggers.
+- **What would change the assessment.** Matching upstream measures in lines with and without a CHMP7 rise would weaken it. So would the exceptions disappearing in an independent cohort with denser sampling.
+- **Next check.** Look for donor-level actin, cofilin or transport data in the same lines. Keep [H024](#h024) scoped to a sequence that can occur.
 
 ## Update rules
 

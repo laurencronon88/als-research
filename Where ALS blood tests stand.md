@@ -1,6 +1,6 @@
 # Where ALS blood tests stand
 
-Written 14 December 2026 with help from an AI research tool. Not reviewed by a scientist. Everything here comes from public sources, linked below.
+Written 14 December 2026 with help from an AI research tool. One serum test added 19 December 2026. Not reviewed by a scientist. Everything here comes from public sources, linked below.
 
 ## The short version
 
@@ -18,6 +18,7 @@ Written 14 December 2026 with help from an AI research tool. Not reviewed by a s
 | TDP-43 protein itself | The amount of the protein that fails in most ALS | Studied for years. A [2026 review in Brain](https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag297/8786089) says results are hard to interpret because the protein clumps, comes in many forms, and blood and spinal-fluid readings do not match well. | Too little of it, and no agreed test. |
 | TDP-43 "seeds" from a nasal swab | Whether a sample can trigger TDP-43 clumping in the lab | A [2025 study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12034174/) found a positive result in about 47% of patients. | Misses about half of patients, and some people without ALS tested positive. |
 | TDP-43 in blood vesicles | TDP-43 inside tiny packets that cells release into blood | A [704-patient study](https://pubmed.ncbi.nlm.nih.gov/38890531/) used it to help tell related diseases apart. | Hard to do consistently; methods are not standardised. |
+| TDP-43 RNA-binding activity in serum | How much TDP-43 in a blood sample can still attach to a synthetic RNA probe | A [2026 study](https://www.mdpi.com/2079-6374/16/8/446) of 1,080 stored serum samples found higher average readings in people with ALS than in healthy volunteers. At a cutoff that cleared 95% of healthy volunteers, it flagged about 56% of ALS samples. | Everyone with ALS had already been diagnosed, so it shows nothing yet about early detection. Small groups with frontotemporal dementia and Alzheimer's read at least as high. Most authors work for companies developing the test. It needs independent confirmation. |
 | Cryptic HDGFL2 | A protein product of altered RNA processing | [Detected in spinal fluid](https://www.nature.com/articles/s41591-023-02788-5) in 19 of 44 sporadic ALS cases and 9 of 62 controls | Limited separation. Early findings in genetic carriers need separate validation in sporadic blood samples. |
 | Blood protein panels | Patterns across many proteins measured at once | In gene carriers, a [19-protein panel](https://www.nih.gov/news-events/news-releases/new-blood-based-biomarkers-predict-when-als-symptoms-will-emerge) predicted when symptoms would begin. | Shown mainly in people with known ALS mutations, who are a minority of cases. |
 
@@ -36,5 +37,5 @@ Written 14 December 2026 with help from an AI research tool. Not reviewed by a s
 ## Limits
 
 - This is a plain-language summary of a fast-moving field. Details will date quickly.
-- Some sources were read as summaries, not in full.
+- Some sources were read as summaries, not in full. The serum activity study was read in part.
 - Unpublished work is not covered.
