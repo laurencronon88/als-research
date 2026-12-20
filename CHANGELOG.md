@@ -1,5 +1,9 @@
 # Change log
 
+## 19 December 2026 · Full-text check of H034 and H035
+
+Read both papers in full. Cofilin phosphorylation followed TDP-43 pathology in the mouse model, so [H034](hypothesis-registry.md#h034) now reads as a possible loop component and supports [H004](hypothesis-registry.md#h004). The dynein mice had TDP-43 puncta without significant motor neuron loss, which limits [H035](hypothesis-registry.md#h035). Confidence unchanged.
+
 ## 19 December 2026 · Routes outside the pore sequence
 
 Added [H034–H036](hypothesis-registry.md#h034) for published actin and dynein model findings and a test of whether lines without a measured CHMP7 rise follow a different route. Added a serum TDP-43 activity test to the [blood test notes](Where%20ALS%20blood%20tests%20stand.md). The two model entries rely on abstracts. No existing assessment changed.
