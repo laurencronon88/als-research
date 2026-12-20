@@ -53,6 +53,7 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H034](#h034) | 2026-12-19 | Actin disruption before TDP-43 pathology | Active | Low |
 | [H035](#h035) | 2026-12-19 | Retrograde transport failure before TDP-43 pathology | Active | Low |
 | [H036](#h036) | 2026-12-19 | Several routes to one failure | Active | Low |
+| [H037](#h037) | 2026-12-19 | Specific pesticide exposure and ALS incidence | Active | Low |
 
 ## Decision history
 
@@ -77,6 +78,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-18 | H024 | [Study 10](studies/10-exceptions.md) identified exceptions to an obligatory CHMP7 rise. Retained moderate confidence in the narrower claim that this sequence can occur. |
 | 2026-12-19 | H024, H025 | [Study 11](studies/11-transport.md) found divergent TDP-43 changes despite similar median pore declines. No exact match for the 30 lines without high CHMP7 in Supplemental Figure 17. Retain model-specific claims at Moderate. |
 | 2026-12-19 | H034–H036 | Logged two published model routes that do not start at the nuclear pore, [cofilin and actin](https://pubmed.ncbi.nlm.nih.gov/41804798/) and [dynein](https://doi.org/10.1016/j.bbadis.2024.167540). Both were assessed from abstracts. Opened H036 to test whether the [Study 10](studies/10-exceptions.md) exceptions reflect a different route or a sampling gap. No existing assessment changed. |
+| 2026-12-19 | H034–H037 | [Study 12](studies/12-pesticides.md) checked published actin sample counts and contrasted axonal and nuclear transport. Retained low confidence in H034–H036. Opened H037 after comparing chemical-specific human studies. |
 
 ## Entries
 
@@ -450,9 +452,9 @@ In sporadic ALS donor models with established nuclear import and RNA defects, re
 In a motor neuron-like cell line, stabilizing filamentous actin can produce TDP-43 mislocalization, inclusions and recruitment into stress granules. Inactive, phosphorylated cofilin would shift actin in the same direction.
 
 - **Evidence.** [Jagaraj et al., Brain 2026](https://pubmed.ncbi.nlm.nih.gov/41804798/) reported more phosphorylated cofilin in spinal motor neurons from sporadic ALS donors than in controls, and more filamentous actin in tissue lysates. A cofilin peptide that cannot be phosphorylated reduced TDP-43 pathology and cell death in culture.
-- **Counterevidence or limit.** Assessed from the abstract. Donor numbers and family history were not checked. Postmortem tissue cannot establish order. The mouse and cell models were built by placing TDP-43 in the cytoplasm, so the cofilin change in those models followed TDP-43 mislocalization. A consequence or a feedback loop fits as well as a trigger. The causal test used a drug with broad effects on actin in a mouse hybrid cell line. One research group.
+- **Counterevidence or limit.** [Study 12](studies/12-pesticides.md) checked Figures 1 and 2. The actin comparison included six cases without reported family history and six controls. Comprehensive genetic exclusion remains unverified. Postmortem tissue cannot establish order. The mouse and cell models were built by placing TDP-43 in the cytoplasm, so the cofilin change in those models followed TDP-43 mislocalization. A consequence or a feedback loop fits as well as a trigger. The causal test used a drug with broad effects on actin in a mouse hybrid cell line. One research group.
 - **What would change the assessment.** Cofilin phosphorylation appearing before loss of TDP-43 function in sporadic donor-derived neurons would support an upstream role. Normal cofilin and actin measures in lines that already show RNA errors would weaken it.
-- **Next check.** Read the [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13730557/) for donor counts, genetic testing and timing. Search for independent replication. Check whether any sporadic donor line dataset includes cofilin or actin measures.
+- **Next check.** Read the [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13730557/) for genetic testing and timing. Search for independent replication. Check whether any sporadic donor line dataset includes cofilin or actin measures.
 
 ### H035
 
@@ -475,6 +477,17 @@ Sporadic ALS donor lines reach TDP-43 dysfunction by more than one upstream rout
 - **Counterevidence or limit.** Eleven of the twelve exceptions had low Ran. They may follow the same transport route with a CHMP7 change missed between sampling days. This project has not checked whether that cohort has actin, cofilin or axonal transport measures. Different triggers in different models cannot show that different people have different triggers.
 - **What would change the assessment.** Matching upstream measures in lines with and without a CHMP7 rise would weaken it. So would the exceptions disappearing in an independent cohort with denser sampling.
 - **Next check.** Look for donor-level actin, cofilin or transport data in the same lines. Keep [H024](#h024) scoped to a sequence that can occur.
+
+### H037
+
+**Specific pesticide exposure and ALS incidence** · Proposed 2026-12-19 · Project inference · Active · Low confidence
+
+Greater cumulative exposure to chlorpyrifos before symptoms is associated with higher incidence of sporadic ALS after accounting for other agricultural exposures.
+
+- **Evidence.** [Study 12](studies/12-pesticides.md) found a geographic association and evidence of altered axonal transport in rat cells. Occupational studies support investigating the broader class.
+- **Counterevidence or limit.** Individual reported use in the Agricultural Health Study showed no clear increase. Geographic application estimates cannot establish absorbed dose. Golf participation cannot identify a chemical.
+- **What would change the assessment.** Repeated null results with precise individual exposure estimates would weaken this specific claim. Consistent gradients across prospective cohorts would strengthen it.
+- **Next check.** Compare pre-symptom exposure records across incident cases and controls with similar occupation, geography and smoking histories. Assess carbaryl separately.
 
 ## Update rules
 
