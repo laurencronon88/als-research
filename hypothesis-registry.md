@@ -54,6 +54,7 @@ The proposal date is the earliest dated project note used to reconstruct the cla
 | [H035](#h035) | 2026-12-19 | Retrograde transport failure before TDP-43 pathology | Active | Low |
 | [H036](#h036) | 2026-12-19 | Several routes to one failure | Active | Low |
 | [H037](#h037) | 2026-12-19 | Specific pesticide exposure and ALS incidence | Active | Low |
+| [H038](#h038) | 2026-12-19 | Persistent TDP-43 dysfunction after chlorpyrifos exposure | Active | Low |
 
 ## Decision history
 
@@ -80,6 +81,7 @@ This initial history reconstructs the project record. Status labels were assigne
 | 2026-12-19 | H034–H036 | Logged two published model routes that do not start at the nuclear pore, [cofilin and actin](https://pubmed.ncbi.nlm.nih.gov/41804798/) and [dynein](https://doi.org/10.1016/j.bbadis.2024.167540). Both were assessed from abstracts. Opened H036 to test whether the [Study 10](studies/10-exceptions.md) exceptions reflect a different route or a sampling gap. No existing assessment changed. |
 | 2026-12-19 | H034–H037 | [Study 12](studies/12-pesticides.md) checked published actin sample counts and contrasted axonal and nuclear transport. Retained low confidence in H034–H036. Opened H037 after comparing chemical-specific human studies. |
 | 2026-12-19 | H004, H034, H035 | Read the full [cofilin](https://pmc.ncbi.nlm.nih.gov/articles/PMC13730557/) and [dynein](https://doi.org/10.1016/j.bbadis.2024.167540) papers. Cofilin phosphorylation followed TDP-43 pathology in the mouse model and reversed with recovery. The dynein mice showed TDP-43 puncta without significant motor neuron loss. Previous and new assessment for all three: Active, Low. H034 now reads as a possible loop component. H035 is limited to puncta. Added the cofilin result as evidence for H004. |
+| 2026-12-19 | H004, H008, H037–H038 | [Study 13](studies/13-persistence.md) separated delayed injury from persistent RNA dysfunction. Opened H038 at low confidence. No change to the other assessments. |
 
 ## Entries
 
@@ -489,6 +491,17 @@ Greater cumulative exposure to chlorpyrifos before symptoms is associated with h
 - **Counterevidence or limit.** Individual reported use in the Agricultural Health Study showed no clear increase. Geographic application estimates cannot establish absorbed dose. Golf participation cannot identify a chemical.
 - **What would change the assessment.** Repeated null results with precise individual exposure estimates would weaken this specific claim. Consistent gradients across prospective cohorts would strengthen it.
 - **Next check.** Compare pre-symptom exposure records across incident cases and controls with similar occupation, geography and smoking histories. Assess carbaryl separately.
+
+### H038
+
+**Persistent TDP-43 dysfunction after chlorpyrifos exposure** · Proposed 2026-12-19 · Project inference · Active · Low confidence
+
+In a susceptible subset of human motor neurons, TDP-43-dependent RNA processing remains impaired after chlorpyrifos and active metabolites have cleared.
+
+- **Evidence.** [Study 13](studies/13-persistence.md) found a preliminary localization result in human neural precursor cells and persistent transport deficits in a separate rat study.
+- **Counterevidence or limit.** Neither study measures the proposed sequence. Ongoing exposure, slow recovery or general cell injury could explain the findings.
+- **What would change the assessment.** Reproducible recovery of RNA processing after documented clearance would weaken this prediction. Persistent defects preceding cell loss would strengthen it.
+- **Next check.** Seek independent human motor neuron observations linking chemical clearance, nuclear TDP-43, RNA processing and survival.
 
 ## Update rules
 
