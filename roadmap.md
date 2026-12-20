@@ -12,7 +12,7 @@ Use the [hypothesis registry](hypothesis-registry.md) to track which predictions
 
 [Study 10](studies/10-exceptions.md) · Seek independent data on repeated RNA changes without detectable CHMP7 accumulation. Check assay coverage and batch.
 
-[H036](hypothesis-registry.md#h036) · Check whether the Study 10 exceptions have actin, cofilin or axonal transport measurements. Read the full papers behind [H034](hypothesis-registry.md#h034) and [H035](hypothesis-registry.md#h035) before giving them weight.
+[H036](hypothesis-registry.md#h036) · Check whether the Study 10 exceptions have actin, cofilin or axonal transport measurements. [H034](hypothesis-registry.md#h034) and [H035](hypothesis-registry.md#h035) need independent replication and a measure of RNA processing before they carry weight.
 
 ## Follow-up · Does molecular recovery preserve function?
 

@@ -1,5 +1,9 @@
 # Change log
 
+## 19 December 2026 · Full-text check of H034 and H035
+
+Read both papers in full. Cofilin phosphorylation followed TDP-43 pathology in the mouse model, so [H034](hypothesis-registry.md#h034) now reads as a possible loop component and supports [H004](hypothesis-registry.md#h004). The dynein mice had TDP-43 puncta without significant motor neuron loss, which limits [H035](hypothesis-registry.md#h035). Confidence unchanged.
+
 ## 19 December 2026 · Pesticides and ALS
 
 Added [Study 12](studies/12-pesticides.md), seven estimates, an update to H034 and a chemical-specific hypothesis, H037. Refreshed the workbook to include H034–H037.
