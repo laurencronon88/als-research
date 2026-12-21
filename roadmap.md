@@ -2,6 +2,10 @@
 
 Use the [hypothesis registry](hypothesis-registry.md) to track which predictions each analysis tests.
 
+## Recovery and survival
+
+[Study 14](studies/14-recovery.md) · Test whether recovery improves prediction of later function beyond initial injury and baseline vulnerability in independent sporadic ALS donors.
+
 ## Environmental exposures
 
 [Study 13](studies/13-persistence.md) · Distinguish delayed recovery from progressive injury after chemical clearance. Confirm the specific RNA defect before extrapolating synaptic rescue.
