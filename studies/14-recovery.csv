@@ -1,0 +1,13 @@
+early_pattern,population,series,genes,at_baseline,missing_final,min_pct,max_pct
+Changed,Complete,Control,1258,1175,0,93.4,93.4
+Changed,Complete,CR463.4,1258,777,0,61.76,61.76
+Changed,Complete,CR464.2,1258,826,0,65.66,65.66
+Changed,All matched,Control,1372,1177,112,85.79,93.95
+Changed,All matched,CR463.4,1372,842,7,61.37,61.88
+Changed,All matched,CR464.2,1372,902,3,65.74,65.96
+Stable,Complete,Control,3642,3506,0,96.27,96.27
+Stable,Complete,CR463.4,3642,3157,0,86.68,86.68
+Stable,Complete,CR464.2,3642,2976,0,81.71,81.71
+Stable,All matched,Control,4022,3527,355,87.69,96.52
+Stable,All matched,CR463.4,4022,3477,18,86.45,86.9
+Stable,All matched,CR464.2,4022,3263,29,81.13,81.85

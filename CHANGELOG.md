@@ -1,5 +1,9 @@
 # Change log
 
+## 21 December 2026 · RNA recovery and survival
+
+Added [Study 14](studies/14-recovery.md), including matched RNA trajectories, missing data bounds and a baseline survival comparison. Updated the workbook.
+
 ## 19 December 2026 · Persistence and recovery
 
 Added [Study 13](studies/13-persistence.md), H038 and an RNA sensitivity analysis. Refreshed the workbook, including the revised H034 and H035 assessments.
